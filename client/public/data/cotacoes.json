@@ -1,81 +1,21 @@
 {
-  "ultima_atualizacao": "30/11/2026 23:54",
+  "ultima_atualizacao": "02/12/2026 08:26",
   "estados": [
     {
       "estado": "PR",
       "nome": "CEASA Paraná",
-      "data": "30/11/2026",
+      "data": "01/12/2026",
       "cotacoes": [
         {
-          "produto": "ABACATE BREDA  cx 20 kg",
-          "preco": 110.0,
-          "precos_cidades": {
-            "Curitiba": 110.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 110.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ABACATE QUINTAL cx 20 kg",
-          "preco": 110.0,
-          "precos_cidades": {
-            "Curitiba": 110.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 110.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ABACAXI HAVAI GRAUDO cx 18 kg",
-          "preco": 65.0,
-          "precos_cidades": {
-            "Curitiba": 65.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 65.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ABACAXI PEROLA GRAUDO cx 15 kg",
-          "preco": 65.0,
-          "precos_cidades": {
-            "Curitiba": 65.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 65.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ABACAXI PEROLA GRAUDO un 1,8 kg",
-          "preco": 8.0,
-          "precos_cidades": {
-            "Curitiba": 8.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 8.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
           "produto": "ABOBORA HOKAIDO/KABOTIA sc 20 kg",
-          "preco": 55.0,
+          "preco": 65.0,
           "precos_cidades": {
-            "Curitiba": 55.0
+            "Curitiba": 65.0
           },
           "unidade": "R$",
           "preco_anterior": 55.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
+          "variacao_pct": 18.18,
+          "aumentou": true,
           "diminuiu": false
         },
         {
@@ -92,15 +32,15 @@
         },
         {
           "produto": "ABOBORA MORANGA sc 20 kg",
-          "preco": 40.0,
+          "preco": 35.0,
           "precos_cidades": {
-            "Curitiba": 40.0
+            "Curitiba": 35.0
           },
           "unidade": "R$",
           "preco_anterior": 40.0,
-          "variacao_pct": 0.0,
+          "variacao_pct": -12.5,
           "aumentou": false,
-          "diminuiu": false
+          "diminuiu": true
         },
         {
           "produto": "ABOBORA SECA/PESCOÇO kg",
@@ -115,27 +55,15 @@
           "diminuiu": false
         },
         {
-          "produto": "ABOBRINHA AMARELA EXTRA cx 20 kg",
-          "preco": 40.0,
+          "produto": "ABOBRINHA BJ C/3 A 4 UN bj 500 g",
+          "preco": 4.0,
           "precos_cidades": {
-            "Curitiba": 40.0
+            "Curitiba": 4.0
           },
           "unidade": "R$",
-          "preco_anterior": 40.0,
-          "variacao_pct": 0.0,
+          "preco_anterior": null,
+          "variacao_pct": null,
           "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ABOBRINHA BRANCA EXTRA A cx 20 kg",
-          "preco": 45.0,
-          "precos_cidades": {
-            "Curitiba": 45.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 40.0,
-          "variacao_pct": 12.5,
-          "aumentou": true,
           "diminuiu": false
         },
         {
@@ -211,7 +139,7 @@
           "diminuiu": false
         },
         {
-          "produto": "ALCACHOFRA cx 8 kg",
+          "produto": "ALCACHOFRA  CAIXA cx 9 un",
           "preco": 110.0,
           "precos_cidades": {
             "Curitiba": 110.0
@@ -283,18 +211,6 @@
           "diminuiu": false
         },
         {
-          "produto": "ALFACE CORAÇÃO HIDROPONICO pc 200 g",
-          "preco": 5.0,
-          "precos_cidades": {
-            "Curitiba": 5.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
           "produto": "ALFACE CRESPA GRANDE cx 7 kg",
           "preco": 25.0,
           "precos_cidades": {
@@ -314,18 +230,6 @@
           },
           "unidade": "R$",
           "preco_anterior": 15.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ALFACE FRISÉE  cx 7 kg",
-          "preco": 20.0,
-          "precos_cidades": {
-            "Curitiba": 20.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 20.0,
           "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
@@ -379,26 +283,14 @@
           "diminuiu": false
         },
         {
-          "produto": "ALHO NACIONAL  DESCASCADO pc 1 kg",
-          "preco": 20.0,
+          "produto": "ALFAVACA mç 300 g",
+          "preco": 2.5,
           "precos_cidades": {
-            "Curitiba": 20.0
+            "Curitiba": 2.5
           },
           "unidade": "R$",
-          "preco_anterior": 20.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ALHO NACIONAL ROXO TP 3 A 4 cx 10 kg",
-          "preco": 100.0,
-          "precos_cidades": {
-            "Curitiba": 100.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 100.0,
-          "variacao_pct": 0.0,
+          "preco_anterior": null,
+          "variacao_pct": null,
           "aumentou": false,
           "diminuiu": false
         },
@@ -439,26 +331,14 @@
           "diminuiu": false
         },
         {
-          "produto": "AMEIXA AMARELA cx 18 kg",
-          "preco": 200.0,
+          "produto": "AMEIXA VERMELHA cx 18 kg",
+          "preco": 160.0,
           "precos_cidades": {
-            "Curitiba": 200.0
+            "Curitiba": 160.0
           },
           "unidade": "R$",
           "preco_anterior": null,
           "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "AMEIXA VERMELHA cx 10 kg",
-          "preco": 100.0,
-          "precos_cidades": {
-            "Curitiba": 100.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 100.0,
-          "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
         },
@@ -470,30 +350,6 @@
           },
           "unidade": "R$",
           "preco_anterior": 70.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "AMORA PRETA  bj 300 g",
-          "preco": 8.0,
-          "precos_cidades": {
-            "Curitiba": 8.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 8.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ASPARGO mç 300 g",
-          "preco": 30.0,
-          "precos_cidades": {
-            "Curitiba": 30.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 30.0,
           "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
@@ -517,22 +373,22 @@
             "Curitiba": 40.0
           },
           "unidade": "R$",
-          "preco_anterior": 45.0,
-          "variacao_pct": -11.11,
+          "preco_anterior": 40.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
-          "produto": "BANANA CATURRA SEGUNDA cx 20 kg",
-          "preco": 30.0,
+          "produto": "BANANA MAÇA PRIMEIRA cx 20 kg",
+          "preco": 140.0,
           "precos_cidades": {
-            "Curitiba": 30.0
+            "Curitiba": 140.0
           },
           "unidade": "R$",
-          "preco_anterior": 38.0,
-          "variacao_pct": -21.05,
+          "preco_anterior": null,
+          "variacao_pct": null,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "BANANA PRATA cx 20 kg",
@@ -559,10 +415,10 @@
           "diminuiu": false
         },
         {
-          "produto": "BATATA DOCE BRANCA EXTRA cx 20 kg",
-          "preco": 65.0,
+          "produto": "BATATA DOCE BANDEJA C/3 A 4 bj 750 g",
+          "preco": 3.0,
           "precos_cidades": {
-            "Curitiba": 65.0
+            "Curitiba": 3.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -583,6 +439,18 @@
           "diminuiu": false
         },
         {
+          "produto": "BERINJELA BANDEJA C/3 UN bj 450 g",
+          "preco": 4.0,
+          "precos_cidades": {
+            "Curitiba": 4.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
           "produto": "BERINJELA EXTRA A cx 12 kg",
           "preco": 40.0,
           "precos_cidades": {
@@ -591,6 +459,18 @@
           "unidade": "R$",
           "preco_anterior": 40.0,
           "variacao_pct": 0.0,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
+          "produto": "BETERRABA BANDEJA bj 750 g",
+          "preco": 4.0,
+          "precos_cidades": {
+            "Curitiba": 4.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
           "aumentou": false,
           "diminuiu": false
         },
@@ -613,8 +493,8 @@
             "Curitiba": 4.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
+          "preco_anterior": 4.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
         },
@@ -643,74 +523,26 @@
           "diminuiu": false
         },
         {
-          "produto": "CAIXA PLASTICA VAZIA un 3 kg",
-          "preco": 30.0,
+          "produto": "CEBOLA PERA sc 20 kg",
+          "preco": 130.0,
           "precos_cidades": {
-            "Curitiba": 30.0
+            "Curitiba": 130.0
           },
           "unidade": "R$",
-          "preco_anterior": 30.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "CARA cx 20 kg",
-          "preco": 150.0,
-          "precos_cidades": {
-            "Curitiba": 150.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 160.0,
-          "variacao_pct": -6.25,
+          "preco_anterior": 150.0,
+          "variacao_pct": -13.33,
           "aumentou": false,
           "diminuiu": true
         },
         {
-          "produto": "CARAMBOLA cx 7 kg",
-          "preco": 110.0,
-          "precos_cidades": {
-            "Curitiba": 110.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "CAXI cx 16 kg",
-          "preco": 50.0,
-          "precos_cidades": {
-            "Curitiba": 50.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 50.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "CEBOLA PERA sc 20 kg",
-          "preco": 150.0,
-          "precos_cidades": {
-            "Curitiba": 150.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 150.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
           "produto": "CEBOLA ROXA sc 20 kg",
-          "preco": 190.0,
+          "preco": 200.0,
           "precos_cidades": {
-            "Curitiba": 190.0
+            "Curitiba": 200.0
           },
           "unidade": "R$",
-          "preco_anterior": 180.0,
-          "variacao_pct": 5.56,
+          "preco_anterior": 190.0,
+          "variacao_pct": 5.26,
           "aumentou": true,
           "diminuiu": false
         },
@@ -739,6 +571,30 @@
           "diminuiu": false
         },
         {
+          "produto": "CEBOLINHA  FATIADA bj 500 g",
+          "preco": 5.0,
+          "precos_cidades": {
+            "Curitiba": 5.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
+          "produto": "CENOURA COMUM BANDEJA bj 500 g",
+          "preco": 4.0,
+          "precos_cidades": {
+            "Curitiba": 4.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
           "produto": "CENOURA COMUM EXTRA A cx 20 kg",
           "preco": 30.0,
           "precos_cidades": {
@@ -763,38 +619,26 @@
           "diminuiu": false
         },
         {
-          "produto": "CHUCHU EXTRA cx 20 kg",
-          "preco": 18.0,
-          "precos_cidades": {
-            "Curitiba": 18.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
           "produto": "CHUCHU EXTRA A cx 20 kg",
           "preco": 40.0,
           "precos_cidades": {
             "Curitiba": 40.0
           },
           "unidade": "R$",
-          "preco_anterior": 30.0,
-          "variacao_pct": 33.33,
-          "aumentou": true,
+          "preco_anterior": 40.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
-          "produto": "COCO VERDE un 1,5 kg",
-          "preco": 5.0,
+          "produto": "CHUCHU BABY bj 550 g",
+          "preco": 3.0,
           "precos_cidades": {
-            "Curitiba": 5.0
+            "Curitiba": 3.0
           },
           "unidade": "R$",
-          "preco_anterior": 5.0,
-          "variacao_pct": 0.0,
+          "preco_anterior": null,
+          "variacao_pct": null,
           "aumentou": false,
           "diminuiu": false
         },
@@ -841,9 +685,9 @@
             "Curitiba": 50.0
           },
           "unidade": "R$",
-          "preco_anterior": 30.0,
-          "variacao_pct": 66.67,
-          "aumentou": true,
+          "preco_anterior": 50.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -895,6 +739,18 @@
           "diminuiu": false
         },
         {
+          "produto": "COUVE DE BRUXELA pc 500 g",
+          "preco": 12.0,
+          "precos_cidades": {
+            "Curitiba": 12.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
           "produto": "COUVE FLOR un 1,5 kg",
           "preco": 5.0,
           "precos_cidades": {
@@ -913,9 +769,9 @@
             "Curitiba": 40.0
           },
           "unidade": "R$",
-          "preco_anterior": 30.0,
-          "variacao_pct": 33.33,
-          "aumentou": true,
+          "preco_anterior": 40.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -937,19 +793,7 @@
             "Curitiba": 5.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "COUVE RABANO mç 500 g",
-          "preco": 3.0,
-          "precos_cidades": {
-            "Curitiba": 3.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 3.0,
+          "preco_anterior": 5.0,
           "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
@@ -961,8 +805,8 @@
             "Curitiba": 18.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
+          "preco_anterior": 18.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
         },
@@ -974,42 +818,6 @@
           },
           "unidade": "R$",
           "preco_anterior": 8.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ENDRO   bj 50 g",
-          "preco": 8.0,
-          "precos_cidades": {
-            "Curitiba": 8.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ERVA DOCE mç 400 g",
-          "preco": 10.0,
-          "precos_cidades": {
-            "Curitiba": 10.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 10.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ERVILHA TORTA bj 200 g",
-          "preco": 6.0,
-          "precos_cidades": {
-            "Curitiba": 6.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 6.0,
           "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
@@ -1087,62 +895,14 @@
           "diminuiu": false
         },
         {
-          "produto": "FIGO ROXO cx 1,5 kg",
-          "preco": 60.0,
+          "produto": "FEIJAO PRETO kg",
+          "preco": 5.0,
           "precos_cidades": {
-            "Curitiba": 60.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 60.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "FRAMBOESA cx 2 kg",
-          "preco": 80.0,
-          "precos_cidades": {
-            "Curitiba": 80.0
+            "Curitiba": 5.0
           },
           "unidade": "R$",
           "preco_anterior": null,
           "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "FRAMBOESA   bj 300 g",
-          "preco": 12.0,
-          "precos_cidades": {
-            "Curitiba": 12.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 12.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "GENGIBRE PRIMEIRA cx 16 kg",
-          "preco": 70.0,
-          "precos_cidades": {
-            "Curitiba": 70.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 70.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "GOIABA VERMELHA  cx 20 kg",
-          "preco": 140.0,
-          "precos_cidades": {
-            "Curitiba": 140.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 140.0,
-          "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
         },
@@ -1177,8 +937,8 @@
             "Curitiba": 4.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
+          "preco_anterior": 4.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
         },
@@ -1202,18 +962,6 @@
           },
           "unidade": "R$",
           "preco_anterior": 100.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "JACA kg",
-          "preco": 5.0,
-          "precos_cidades": {
-            "Curitiba": 5.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 5.0,
           "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
@@ -1255,90 +1003,6 @@
           "diminuiu": false
         },
         {
-          "produto": "KIWI IMPORTADO cx 10 kg",
-          "preco": 200.0,
-          "precos_cidades": {
-            "Curitiba": 200.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 200.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "LARANJA BAHIA GRAUDA cx 20 kg",
-          "preco": 90.0,
-          "precos_cidades": {
-            "Curitiba": 90.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 90.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "LARANJA FOLHA MURCHA cx 23 kg",
-          "preco": 50.0,
-          "precos_cidades": {
-            "Curitiba": 50.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "LARANJA LIMA GRAUDA cx 20 kg",
-          "preco": 85.0,
-          "precos_cidades": {
-            "Curitiba": 85.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 85.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "LARANJA PERA GRAUDA cx 20 kg",
-          "preco": 50.0,
-          "precos_cidades": {
-            "Curitiba": 50.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 45.0,
-          "variacao_pct": 11.11,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "LARANJA PERA MEDIA cx 20 kg",
-          "preco": 50.0,
-          "precos_cidades": {
-            "Curitiba": 50.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 45.0,
-          "variacao_pct": 11.11,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "LICHIA cx 3 kg",
-          "preco": 100.0,
-          "precos_cidades": {
-            "Curitiba": 100.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 100.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
           "produto": "LIMAO ROSA cx 20 kg",
           "preco": 50.0,
           "precos_cidades": {
@@ -1351,99 +1015,15 @@
           "diminuiu": false
         },
         {
-          "produto": "LIMAO ROSA  bj 500 g",
-          "preco": 3.0,
+          "produto": "LOURO mç 500 g",
+          "preco": 10.0,
           "precos_cidades": {
-            "Curitiba": 3.0
+            "Curitiba": 10.0
           },
           "unidade": "R$",
           "preco_anterior": null,
           "variacao_pct": null,
           "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "LIMAO TAHITI GRAUDO cx 23 kg",
-          "preco": 120.0,
-          "precos_cidades": {
-            "Curitiba": 120.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 150.0,
-          "variacao_pct": -20.0,
-          "aumentou": false,
-          "diminuiu": true
-        },
-        {
-          "produto": "LIMAO TAHITI MEDIO cx 23 kg",
-          "preco": 110.0,
-          "precos_cidades": {
-            "Curitiba": 110.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 140.0,
-          "variacao_pct": -21.43,
-          "aumentou": false,
-          "diminuiu": true
-        },
-        {
-          "produto": "MAÇA FUJI CAT 1 TP 80 A 100 cx 18 kg",
-          "preco": 120.0,
-          "precos_cidades": {
-            "Curitiba": 120.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 120.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "MAÇA GALA CAT 1 TP 80 A 100 cx 18 kg",
-          "preco": 130.0,
-          "precos_cidades": {
-            "Curitiba": 130.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "MAÇA RED DELICIOUS TP 80 A 100 cx 19 kg",
-          "preco": 200.0,
-          "precos_cidades": {
-            "Curitiba": 200.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 200.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "MAMAO FORMOSA MADURO cx 15 kg",
-          "preco": 90.0,
-          "precos_cidades": {
-            "Curitiba": 90.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 100.0,
-          "variacao_pct": -10.0,
-          "aumentou": false,
-          "diminuiu": true
-        },
-        {
-          "produto": "MAMAO PAPAYA/HAVAI cx 8 kg",
-          "preco": 70.0,
-          "precos_cidades": {
-            "Curitiba": 70.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 60.0,
-          "variacao_pct": 16.67,
-          "aumentou": true,
           "diminuiu": false
         },
         {
@@ -1460,62 +1040,50 @@
         },
         {
           "produto": "MANDIOQUINHA/BATATA SALSA PRIMEIRA cx 20 kg",
-          "preco": 70.74,
+          "preco": 70.85,
           "precos_cidades": {
-            "Curitiba": 70.74
+            "Curitiba": 70.85
           },
           "unidade": "R$",
-          "preco_anterior": 70.91,
-          "variacao_pct": -0.24,
+          "preco_anterior": 70.74,
+          "variacao_pct": 0.16,
+          "aumentou": true,
+          "diminuiu": false
+        },
+        {
+          "produto": "MANDIOQUINHA/BATATA SALSA SEGUNDA cx 20 kg",
+          "preco": 45.0,
+          "precos_cidades": {
+            "Curitiba": 45.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "MANDIOQUINHA/BATATA SALSA  SACOLA cx 5 kg",
-          "preco": 19.19,
+          "preco": 20.0,
           "precos_cidades": {
-            "Curitiba": 19.19
+            "Curitiba": 20.0
           },
           "unidade": "R$",
-          "preco_anterior": 19.17,
-          "variacao_pct": 0.1,
+          "preco_anterior": 19.19,
+          "variacao_pct": 4.22,
           "aumentou": true,
           "diminuiu": false
         },
         {
-          "produto": "MANGA ESPADA COMUM cx 10 kg",
-          "preco": 100.0,
+          "produto": "MANJERICAO bj 50 g",
+          "preco": 2.0,
           "precos_cidades": {
-            "Curitiba": 100.0
+            "Curitiba": 2.0
           },
           "unidade": "R$",
-          "preco_anterior": 100.0,
-          "variacao_pct": 0.0,
+          "preco_anterior": null,
+          "variacao_pct": null,
           "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "MANGA PALMER cx 20 kg",
-          "preco": 65.0,
-          "precos_cidades": {
-            "Curitiba": 65.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 75.0,
-          "variacao_pct": -13.33,
-          "aumentou": false,
-          "diminuiu": true
-        },
-        {
-          "produto": "MANGA TOMMY ATKING cx 20 kg",
-          "preco": 75.0,
-          "precos_cidades": {
-            "Curitiba": 75.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 70.0,
-          "variacao_pct": 7.14,
-          "aumentou": true,
           "diminuiu": false
         },
         {
@@ -1531,50 +1099,14 @@
           "diminuiu": false
         },
         {
-          "produto": "MARACUJA AZEDO cx 12 kg",
-          "preco": 160.0,
+          "produto": "MANJERONA bj 50 g",
+          "preco": 1.5,
           "precos_cidades": {
-            "Curitiba": 160.0
+            "Curitiba": 1.5
           },
           "unidade": "R$",
-          "preco_anterior": 140.0,
-          "variacao_pct": 14.29,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "MELANCIA KODAMA cx 10 kg",
-          "preco": 60.0,
-          "precos_cidades": {
-            "Curitiba": 60.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 60.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "MELANCIA REDONDA kg",
-          "preco": 2.5,
-          "precos_cidades": {
-            "Curitiba": 2.5
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.5,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "MELAO AMARELO COMUM TP-10 cx 13 kg",
-          "preco": 65.0,
-          "precos_cidades": {
-            "Curitiba": 65.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 65.0,
-          "variacao_pct": 0.0,
+          "preco_anterior": null,
+          "variacao_pct": null,
           "aumentou": false,
           "diminuiu": false
         },
@@ -1663,10 +1195,10 @@
           "diminuiu": false
         },
         {
-          "produto": "NECTARINA IMPORTADA cx 9 kg",
-          "preco": 140.0,
+          "produto": "OREGANO BANDEJA bj 50 g",
+          "preco": 1.5,
           "precos_cidades": {
-            "Curitiba": 140.0
+            "Curitiba": 1.5
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -1675,34 +1207,10 @@
           "diminuiu": false
         },
         {
-          "produto": "NECTARINA NACIONAL cx 20 kg",
-          "preco": 150.0,
+          "produto": "PEPINO AODAI/SALADA BANDEJA bj 570 g",
+          "preco": 4.0,
           "precos_cidades": {
-            "Curitiba": 150.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 150.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "OVO BRANCO EXTRA cx c/ 30 dz",
-          "preco": 165.0,
-          "precos_cidades": {
-            "Curitiba": 165.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 165.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "OVO BRANCO GRANDE cx c/ 30 dz",
-          "preco": 160.0,
-          "precos_cidades": {
-            "Curitiba": 160.0
+            "Curitiba": 4.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -1729,10 +1237,10 @@
             "Curitiba": 70.0
           },
           "unidade": "R$",
-          "preco_anterior": 80.0,
-          "variacao_pct": -12.5,
+          "preco_anterior": 70.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "PEPINO JAPONES EXTRA A cx 20 kg",
@@ -1747,100 +1255,16 @@
           "diminuiu": false
         },
         {
-          "produto": "PEPINO JAPONES EXTRA AA cx 20 kg",
-          "preco": 60.0,
-          "precos_cidades": {
-            "Curitiba": 60.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 60.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "PERA IMPORTADA D´ANJOU TP 80 A 100 cx 18 kg",
-          "preco": 160.0,
-          "precos_cidades": {
-            "Curitiba": 160.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 160.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "PERA IMPORTADA PACKHAM´S TP 80 A 100 cx 18 kg",
-          "preco": 155.0,
-          "precos_cidades": {
-            "Curitiba": 155.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 155.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "PESSEGO cx 10 kg",
-          "preco": 60.0,
-          "precos_cidades": {
-            "Curitiba": 60.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
           "produto": "PESSEGO cx 18 kg",
-          "preco": 110.0,
-          "precos_cidades": {
-            "Curitiba": 110.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 120.0,
-          "variacao_pct": -8.33,
-          "aumentou": false,
-          "diminuiu": true
-        },
-        {
-          "produto": "PIMENTA AMERICANA bj 250 g",
-          "preco": 5.0,
-          "precos_cidades": {
-            "Curitiba": 5.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 5.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "PIMENTA AMERICANA cx 12 kg",
-          "preco": 90.0,
-          "precos_cidades": {
-            "Curitiba": 90.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 90.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "PIMENTA BIQUINHO  cx 10 kg",
           "preco": 100.0,
           "precos_cidades": {
             "Curitiba": 100.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
+          "preco_anterior": 110.0,
+          "variacao_pct": -9.09,
           "aumentou": false,
-          "diminuiu": false
+          "diminuiu": true
         },
         {
           "produto": "PIMENTA CAMBUCI cx 12 kg",
@@ -1855,38 +1279,14 @@
           "diminuiu": false
         },
         {
-          "produto": "PIMENTA DEDO DE MOÇA/AR bj 150 g",
-          "preco": 5.0,
+          "produto": "PIMENTA CAMBUCI BANDEJA cx 300 g",
+          "preco": 4.0,
           "precos_cidades": {
-            "Curitiba": 5.0
+            "Curitiba": 4.0
           },
           "unidade": "R$",
-          "preco_anterior": 5.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "PIMENTA DEDO DE MOÇA/AR cx 10 kg",
-          "preco": 200.0,
-          "precos_cidades": {
-            "Curitiba": 200.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 200.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "PIMENTÃO AMARELO EXTRA AA cx 12 kg",
-          "preco": 170.0,
-          "precos_cidades": {
-            "Curitiba": 170.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 170.0,
-          "variacao_pct": 0.0,
+          "preco_anterior": null,
+          "variacao_pct": null,
           "aumentou": false,
           "diminuiu": false
         },
@@ -1903,6 +1303,18 @@
           "diminuiu": false
         },
         {
+          "produto": "PIMENTÃO VERDE BANDEJA bj 300 g",
+          "preco": 5.0,
+          "precos_cidades": {
+            "Curitiba": 5.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
           "produto": "PIMENTÃO VERDE EXTRA A cx 12 kg",
           "preco": 80.0,
           "precos_cidades": {
@@ -1915,38 +1327,14 @@
           "diminuiu": false
         },
         {
-          "produto": "PIMENTÃO VERMELHO EXTRA A cx 12 kg",
-          "preco": 130.0,
+          "produto": "QUIABO bj 300 g",
+          "preco": 5.0,
           "precos_cidades": {
-            "Curitiba": 130.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 130.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "PITAIA C/12UN cx 4 kg",
-          "preco": 120.0,
-          "precos_cidades": {
-            "Curitiba": 120.0
+            "Curitiba": 5.0
           },
           "unidade": "R$",
           "preco_anterior": null,
           "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "QUEIJO SOJA TUFU pç 500 g",
-          "preco": 14.0,
-          "precos_cidades": {
-            "Curitiba": 14.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 14.0,
-          "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
         },
@@ -2011,6 +1399,18 @@
           "diminuiu": false
         },
         {
+          "produto": "RADITE HIDROPONICO pc 300 g",
+          "preco": 2.5,
+          "precos_cidades": {
+            "Curitiba": 2.5
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
           "produto": "RAPADURA   pc 500 g",
           "preco": 5.0,
           "precos_cidades": {
@@ -2024,14 +1424,14 @@
         },
         {
           "produto": "REPOLHO ROXO eng 25 kg",
-          "preco": 45.0,
+          "preco": 50.0,
           "precos_cidades": {
-            "Curitiba": 45.0
+            "Curitiba": 50.0
           },
           "unidade": "R$",
           "preco_anterior": 45.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
+          "variacao_pct": 11.11,
+          "aumentou": true,
           "diminuiu": false
         },
         {
@@ -2043,6 +1443,18 @@
           "unidade": "R$",
           "preco_anterior": 3.0,
           "variacao_pct": 0.0,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
+          "produto": "REPOLHO VERDE CABEÇA GRANDE cb 2,5 kg",
+          "preco": 5.0,
+          "precos_cidades": {
+            "Curitiba": 5.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
           "aumentou": false,
           "diminuiu": false
         },
@@ -2083,18 +1495,6 @@
           "diminuiu": false
         },
         {
-          "produto": "ROMA cx 4 kg",
-          "preco": 100.0,
-          "precos_cidades": {
-            "Curitiba": 100.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
           "produto": "RUCULA mç 300 g",
           "preco": 3.0,
           "precos_cidades": {
@@ -2125,20 +1525,8 @@
             "Curitiba": 6.0
           },
           "unidade": "R$",
-          "preco_anterior": 10.0,
-          "variacao_pct": -40.0,
-          "aumentou": false,
-          "diminuiu": true
-        },
-        {
-          "produto": "SALSÃO (AIPO) HIDROPONICO  mç 2 kg",
-          "preco": 8.0,
-          "precos_cidades": {
-            "Curitiba": 8.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
+          "preco_anterior": 6.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
         },
@@ -2167,6 +1555,18 @@
           "diminuiu": false
         },
         {
+          "produto": "SALVIA bj 50 g",
+          "preco": 1.5,
+          "precos_cidades": {
+            "Curitiba": 1.5
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
           "produto": "TANGERINA MONTEN/BERGAM cx 20 kg",
           "preco": 90.0,
           "precos_cidades": {
@@ -2179,26 +1579,14 @@
           "diminuiu": false
         },
         {
-          "produto": "TANGERINA MURKOTE MEDIA cx 23 kg",
-          "preco": 115.0,
+          "produto": "TEMPEROS VARIADOS  bj 50 g",
+          "preco": 2.0,
           "precos_cidades": {
-            "Curitiba": 115.0
+            "Curitiba": 2.0
           },
           "unidade": "R$",
           "preco_anterior": null,
           "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "TANGERINA PONKAN GRAUDA cx 20 kg",
-          "preco": 60.0,
-          "precos_cidades": {
-            "Curitiba": 60.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 60.0,
-          "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
         },
@@ -2209,10 +1597,10 @@
             "Curitiba": 200.0
           },
           "unidade": "R$",
-          "preco_anterior": 250.0,
-          "variacao_pct": -20.0,
+          "preco_anterior": 200.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "TOMATE CEREJA  cx 20 kg",
@@ -2257,22 +1645,10 @@
             "Curitiba": 200.0
           },
           "unidade": "R$",
-          "preco_anterior": 250.0,
-          "variacao_pct": -20.0,
+          "preco_anterior": 200.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
-          "diminuiu": true
-        },
-        {
-          "produto": "TOMATE SALADETE EXTRA AA cx 20 kg",
-          "preco": 260.0,
-          "precos_cidades": {
-            "Curitiba": 260.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 300.0,
-          "variacao_pct": -13.33,
-          "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "TOMILHO bj 50 g",
@@ -2287,42 +1663,6 @@
           "diminuiu": false
         },
         {
-          "produto": "UVA NIAGARA ROSADA cx 8 kg",
-          "preco": 100.0,
-          "precos_cidades": {
-            "Curitiba": 100.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 100.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "UVA THOMPSON NACIONAL cx 5 kg",
-          "preco": 80.0,
-          "precos_cidades": {
-            "Curitiba": 80.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 80.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "UVA VITORIA NACIONAL cx 5 kg",
-          "preco": 65.0,
-          "precos_cidades": {
-            "Curitiba": 65.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 65.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
           "produto": "VAGEM BANDEJA bj 300 g",
           "preco": 6.0,
           "precos_cidades": {
@@ -2330,18 +1670,6 @@
           },
           "unidade": "R$",
           "preco_anterior": 6.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "VAGEM SEM FIO bj 300 g",
-          "preco": 5.0,
-          "precos_cidades": {
-            "Curitiba": 5.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 5.0,
           "variacao_pct": 0.0,
           "aumentou": false,
           "diminuiu": false
@@ -2360,82 +1688,46 @@
         }
       ],
       "fonte": "https://celepar7.pr.gov.br/ceasa/hoje.asp",
-      "total_produtos": 196,
-      "total_aumentos": 11,
-      "total_diminuicoes": 14,
+      "total_produtos": 140,
+      "total_aumentos": 5,
+      "total_diminuicoes": 3,
       "aumentos": [
         {
-          "produto": "COUVE BROCOLO dz 6 kg",
-          "preco": 50.0,
-          "preco_anterior": 30.0,
-          "variacao_pct": 66.67
+          "produto": "ABOBORA HOKAIDO/KABOTIA sc 20 kg",
+          "preco": 65.0,
+          "preco_anterior": 55.0,
+          "variacao_pct": 18.18
         },
         {
-          "produto": "CHUCHU EXTRA A cx 20 kg",
-          "preco": 40.0,
-          "preco_anterior": 30.0,
-          "variacao_pct": 33.33
-        },
-        {
-          "produto": "COUVE FLOR MEDIA dz 20 kg",
-          "preco": 40.0,
-          "preco_anterior": 30.0,
-          "variacao_pct": 33.33
-        },
-        {
-          "produto": "MAMAO PAPAYA/HAVAI cx 8 kg",
-          "preco": 70.0,
-          "preco_anterior": 60.0,
-          "variacao_pct": 16.67
-        },
-        {
-          "produto": "MARACUJA AZEDO cx 12 kg",
-          "preco": 160.0,
-          "preco_anterior": 140.0,
-          "variacao_pct": 14.29
-        },
-        {
-          "produto": "ABOBRINHA BRANCA EXTRA A cx 20 kg",
-          "preco": 45.0,
-          "preco_anterior": 40.0,
-          "variacao_pct": 12.5
-        },
-        {
-          "produto": "LARANJA PERA GRAUDA cx 20 kg",
+          "produto": "REPOLHO ROXO eng 25 kg",
           "preco": 50.0,
           "preco_anterior": 45.0,
           "variacao_pct": 11.11
-        },
-        {
-          "produto": "LARANJA PERA MEDIA cx 20 kg",
-          "preco": 50.0,
-          "preco_anterior": 45.0,
-          "variacao_pct": 11.11
-        },
-        {
-          "produto": "MANGA TOMMY ATKING cx 20 kg",
-          "preco": 75.0,
-          "preco_anterior": 70.0,
-          "variacao_pct": 7.14
         },
         {
           "produto": "CEBOLA ROXA sc 20 kg",
-          "preco": 190.0,
-          "preco_anterior": 180.0,
-          "variacao_pct": 5.56
+          "preco": 200.0,
+          "preco_anterior": 190.0,
+          "variacao_pct": 5.26
         },
         {
           "produto": "MANDIOQUINHA/BATATA SALSA  SACOLA cx 5 kg",
-          "preco": 19.19,
-          "preco_anterior": 19.17,
-          "variacao_pct": 0.1
+          "preco": 20.0,
+          "preco_anterior": 19.19,
+          "variacao_pct": 4.22
+        },
+        {
+          "produto": "MANDIOQUINHA/BATATA SALSA PRIMEIRA cx 20 kg",
+          "preco": 70.85,
+          "preco_anterior": 70.74,
+          "variacao_pct": 0.16
         }
       ]
     },
     {
       "estado": "SC",
       "nome": "CEASA Santa Catarina",
-      "data": "30/11/2026",
+      "data": "01/12/2026",
       "cotacoes": [
         {
           "produto": "ABACATE",
@@ -2465,9 +1757,9 @@
           "preco_min": 30.0,
           "preco_max": 40.0,
           "unidade": "R$",
-          "preco_anterior": 30.0,
-          "variacao_pct": 16.67,
-          "aumentou": true,
+          "preco_anterior": 35.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -2487,10 +1779,10 @@
           "preco_min": 50.0,
           "preco_max": 70.0,
           "unidade": "R$",
-          "preco_anterior": 70.0,
-          "variacao_pct": -14.29,
+          "preco_anterior": 60.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "ABOBORA MORANGA",
@@ -2498,9 +1790,9 @@
           "preco_min": 35.0,
           "preco_max": 40.0,
           "unidade": "R$",
-          "preco_anterior": 35.0,
-          "variacao_pct": 14.29,
-          "aumentou": true,
+          "preco_anterior": 40.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -2517,7 +1809,7 @@
         {
           "produto": "ACELGA",
           "preco": 3.0,
-          "preco_min": 3.0,
+          "preco_min": 2.5,
           "preco_max": 3.5,
           "unidade": "R$",
           "preco_anterior": 3.0,
@@ -2551,7 +1843,7 @@
           "produto": "AIPIM",
           "preco": 60.0,
           "preco_min": 60.0,
-          "preco_max": 65.0,
+          "preco_max": 70.0,
           "unidade": "R$",
           "preco_anterior": 60.0,
           "variacao_pct": 0.0,
@@ -2837,7 +2129,7 @@
           "produto": "BATATA DOCE",
           "preco": 50.0,
           "preco_min": 45.0,
-          "preco_max": 50.0,
+          "preco_max": 55.0,
           "unidade": "R$",
           "preco_anterior": 50.0,
           "variacao_pct": 0.0,
@@ -2872,9 +2164,9 @@
           "preco_min": 80.0,
           "preco_max": 90.0,
           "unidade": "R$",
-          "preco_anterior": 70.0,
-          "variacao_pct": 21.43,
-          "aumentou": true,
+          "preco_anterior": 85.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -2894,9 +2186,9 @@
           "preco_min": 150.0,
           "preco_max": 150.0,
           "unidade": "R$",
-          "preco_anterior": 120.0,
-          "variacao_pct": 25.0,
-          "aumentou": true,
+          "preco_anterior": 150.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -2993,9 +2285,9 @@
           "preco_min": 2.0,
           "preco_max": 3.0,
           "unidade": "R$",
-          "preco_anterior": 2.0,
-          "variacao_pct": 25.0,
-          "aumentou": true,
+          "preco_anterior": 2.5,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -3136,10 +2428,10 @@
           "preco_min": 130.0,
           "preco_max": 150.0,
           "unidade": "R$",
-          "preco_anterior": 150.0,
-          "variacao_pct": -6.67,
+          "preco_anterior": 140.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "CEBOLA ROXA(O)",
@@ -3147,9 +2439,9 @@
           "preco_min": 160.0,
           "preco_max": 180.0,
           "unidade": "R$",
-          "preco_anterior": 160.0,
-          "variacao_pct": 6.25,
-          "aumentou": true,
+          "preco_anterior": 170.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -3177,8 +2469,8 @@
         {
           "produto": "CENOURA",
           "preco": 55.0,
-          "preco_min": 55.0,
-          "preco_max": 55.0,
+          "preco_min": 50.0,
+          "preco_max": 60.0,
           "unidade": "R$",
           "preco_anterior": 55.0,
           "variacao_pct": 0.0,
@@ -3213,9 +2505,9 @@
           "preco_min": 35.0,
           "preco_max": 45.0,
           "unidade": "R$",
-          "preco_anterior": 35.0,
-          "variacao_pct": 14.29,
-          "aumentou": true,
+          "preco_anterior": 40.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -3321,7 +2613,7 @@
           "produto": "ERVILHA",
           "preco": 4.0,
           "preco_min": 3.5,
-          "preco_max": 4.0,
+          "preco_max": 5.5,
           "unidade": "R$",
           "preco_anterior": 4.0,
           "variacao_pct": 0.0,
@@ -3508,7 +2800,7 @@
           "produto": "JILÓ",
           "preco": 4.0,
           "preco_min": 4.0,
-          "preco_max": 5.0,
+          "preco_max": 4.5,
           "unidade": "R$",
           "preco_anterior": 4.0,
           "variacao_pct": 0.0,
@@ -3738,12 +3030,12 @@
         {
           "produto": "MARACUJÁ AZEDO",
           "preco": 150.0,
-          "preco_min": 145.0,
+          "preco_min": 150.0,
           "preco_max": 160.0,
           "unidade": "R$",
-          "preco_anterior": 145.0,
-          "variacao_pct": 3.45,
-          "aumentou": true,
+          "preco_anterior": 150.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -3851,10 +3143,10 @@
           "preco_min": 2.7,
           "preco_max": 3.0,
           "unidade": "R$",
-          "preco_anterior": 2.9,
-          "variacao_pct": -3.45,
+          "preco_anterior": 2.8,
+          "variacao_pct": 0.0,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "MELANCIA KODAMA",
@@ -3935,13 +3227,13 @@
         },
         {
           "produto": "MORANGO",
-          "preco": 12.0,
+          "preco": 15.0,
           "preco_min": 12.0,
-          "preco_max": 15.0,
+          "preco_max": 17.0,
           "unidade": "R$",
           "preco_anterior": 12.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
+          "variacao_pct": 25.0,
+          "aumentou": true,
           "diminuiu": false
         },
         {
@@ -3959,7 +3251,7 @@
           "produto": "NABO",
           "preco": 5.0,
           "preco_min": 5.0,
-          "preco_max": 5.0,
+          "preco_max": 6.0,
           "unidade": "R$",
           "preco_anterior": 5.0,
           "variacao_pct": 0.0,
@@ -4133,12 +3425,12 @@
         },
         {
           "produto": "PEPINO SALADA",
-          "preco": 50.0,
-          "preco_min": 50.0,
-          "preco_max": 60.0,
+          "preco": 45.0,
+          "preco_min": 45.0,
+          "preco_max": 50.0,
           "unidade": "R$",
-          "preco_anterior": 60.0,
-          "variacao_pct": -16.67,
+          "preco_anterior": 50.0,
+          "variacao_pct": -10.0,
           "aumentou": false,
           "diminuiu": true
         },
@@ -4214,9 +3506,9 @@
           "preco_min": 150.0,
           "preco_max": 192.0,
           "unidade": "R$",
-          "preco_anterior": 150.0,
-          "variacao_pct": 28.0,
-          "aumentou": true,
+          "preco_anterior": 192.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -4236,21 +3528,21 @@
           "preco_min": 130.0,
           "preco_max": 150.0,
           "unidade": "R$",
-          "preco_anterior": 170.0,
-          "variacao_pct": -17.65,
+          "preco_anterior": 140.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "PIMENTÃO VERDE",
-          "preco": 70.0,
+          "preco": 60.0,
           "preco_min": 60.0,
           "preco_max": 70.0,
           "unidade": "R$",
           "preco_anterior": 70.0,
-          "variacao_pct": 0.0,
+          "variacao_pct": -14.29,
           "aumentou": false,
-          "diminuiu": false
+          "diminuiu": true
         },
         {
           "produto": "PIMENTÃO VERMELHO(A)",
@@ -4320,19 +3612,19 @@
         },
         {
           "produto": "QUIABO",
-          "preco": 4.0,
+          "preco": 4.5,
           "preco_min": 0.25,
           "preco_max": 5.0,
           "unidade": "R$",
           "preco_anterior": 4.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
+          "variacao_pct": 12.5,
+          "aumentou": true,
           "diminuiu": false
         },
         {
           "produto": "RABANETE",
           "preco": 2.0,
-          "preco_min": 2.0,
+          "preco_min": 1.5,
           "preco_max": 2.0,
           "unidade": "R$",
           "preco_anterior": 2.0,
@@ -4354,7 +3646,7 @@
         {
           "produto": "REPOLHO ROXA(O)",
           "preco": 3.0,
-          "preco_min": 3.0,
+          "preco_min": 2.5,
           "preco_max": 3.5,
           "unidade": "R$",
           "preco_anterior": 3.0,
@@ -4365,8 +3657,8 @@
         {
           "produto": "REPOLHO VERDE",
           "preco": 2.5,
-          "preco_min": 2.0,
-          "preco_max": 2.5,
+          "preco_min": 2.5,
+          "preco_max": 3.0,
           "unidade": "R$",
           "preco_anterior": 2.5,
           "variacao_pct": 0.0,
@@ -4409,7 +3701,7 @@
         {
           "produto": "SALSÃO",
           "preco": 8.0,
-          "preco_min": 8.0,
+          "preco_min": 7.5,
           "preco_max": 8.5,
           "unidade": "R$",
           "preco_anterior": 8.0,
@@ -4500,10 +3792,10 @@
           "preco_min": 20.0,
           "preco_max": 26.0,
           "unidade": "R$",
-          "preco_anterior": 28.0,
-          "variacao_pct": -14.29,
+          "preco_anterior": 24.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "TOMATE ITALIANO",
@@ -4518,12 +3810,12 @@
         },
         {
           "produto": "TOMATE LONGA VIDA",
-          "preco": 190.0,
-          "preco_min": 180.0,
+          "preco": 180.0,
+          "preco_min": 160.0,
           "preco_max": 200.0,
           "unidade": "R$",
-          "preco_anterior": 200.0,
-          "variacao_pct": -5.0,
+          "preco_anterior": 190.0,
+          "variacao_pct": -5.26,
           "aumentou": false,
           "diminuiu": true
         },
@@ -4673,69 +3965,27 @@
       ],
       "fonte": "https://www.ceasa.sc.gov.br/index.php/cotacao-de-precos",
       "total_produtos": 203,
-      "total_aumentos": 9,
-      "total_diminuicoes": 7,
+      "total_aumentos": 2,
+      "total_diminuicoes": 3,
       "aumentos": [
         {
-          "produto": "PIMENTA VERMELHO(A)",
-          "preco": 192.0,
-          "preco_anterior": 150.0,
-          "variacao_pct": 28.0
-        },
-        {
-          "produto": "BATATA INGLESA ROSA",
-          "preco": 150.0,
-          "preco_anterior": 120.0,
+          "produto": "MORANGO",
+          "preco": 15.0,
+          "preco_anterior": 12.0,
           "variacao_pct": 25.0
         },
         {
-          "produto": "BRÓCOLIS CHINÊS",
-          "preco": 2.5,
-          "preco_anterior": 2.0,
-          "variacao_pct": 25.0
-        },
-        {
-          "produto": "BATATA INGLESA",
-          "preco": 85.0,
-          "preco_anterior": 70.0,
-          "variacao_pct": 21.43
-        },
-        {
-          "produto": "ABOBORA ABOBRINHA ITALIANA",
-          "preco": 35.0,
-          "preco_anterior": 30.0,
-          "variacao_pct": 16.67
-        },
-        {
-          "produto": "ABOBORA MORANGA",
-          "preco": 40.0,
-          "preco_anterior": 35.0,
-          "variacao_pct": 14.29
-        },
-        {
-          "produto": "CHUCHU",
-          "preco": 40.0,
-          "preco_anterior": 35.0,
-          "variacao_pct": 14.29
-        },
-        {
-          "produto": "CEBOLA ROXA(O)",
-          "preco": 170.0,
-          "preco_anterior": 160.0,
-          "variacao_pct": 6.25
-        },
-        {
-          "produto": "MARACUJÁ AZEDO",
-          "preco": 150.0,
-          "preco_anterior": 145.0,
-          "variacao_pct": 3.45
+          "produto": "QUIABO",
+          "preco": 4.5,
+          "preco_anterior": 4.0,
+          "variacao_pct": 12.5
         }
       ]
     },
     {
       "estado": "RS",
       "nome": "CEASA Rio Grande do Sul",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "cotacoes": [],
       "erro": "Não foi possível encontrar planilha de cotações",
       "fonte": "https://ceasa.rs.gov.br/cotacoes-de-precos",
