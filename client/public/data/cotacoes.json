@@ -1,16 +1,16 @@
 {
-  "ultima_atualizacao": "03/12/2026 13:04",
+  "ultima_atualizacao": "04/12/2026 19:34",
   "estados": [
     {
       "estado": "PR",
       "nome": "CEASA Paraná",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "cotacoes": [
         {
-          "produto": "ABACATE MARGARIDA cx 20 kg",
-          "preco": 75.0,
+          "produto": "ABACATE BREDA  cx 20 kg",
+          "preco": 135.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 75.0
+            "Londrina": 135.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -19,118 +19,34 @@
           "diminuiu": false
         },
         {
-          "produto": "ABACAXI HAVAI GRAUDO cx 18 kg",
-          "preco": 72.0,
+          "produto": "ABACATE MARGARIDA cx 20 kg",
+          "preco": 96.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 72.0
+            "Cascavel": 96.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
+          "preco_anterior": 75.0,
+          "variacao_pct": 28.0,
+          "aumentou": true,
           "diminuiu": false
         },
         {
           "produto": "ABACAXI PEROLA GRAUDO cx 15 kg",
-          "preco": 85.0,
+          "preco": 65.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 85.0
+            "Londrina": 65.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ABACAXI PEROLA GRAUDO un 1,8 kg",
-          "preco": 10.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 10.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ABOBORA HOKAIDO/KABOTIA sc 20 kg",
-          "preco": 78.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 78.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 65.0,
-          "variacao_pct": 20.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "ABOBRINHA VERDE EXTRA AA cx 20 kg",
-          "preco": 57.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 57.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "AGRIAO mç 400 g",
-          "preco": 3.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 3.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.5,
-          "variacao_pct": 20.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "AGRIÃO HIDROPONICO pc 300 g",
-          "preco": 3.5,
-          "precos_cidades": {
-            "Foz do Iguaçu": 3.5
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.5,
-          "variacao_pct": 40.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "AIPIM-MANDIOCA PRIMEIRA cx 20 kg",
-          "preco": 60.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 60.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 70.0,
-          "variacao_pct": -14.29,
+          "preco_anterior": 85.0,
+          "variacao_pct": -23.53,
           "aumentou": false,
           "diminuiu": true
         },
         {
-          "produto": "ALECRIM MAÇO mç 200 g",
-          "preco": 7.0,
+          "produto": "ABACAXI PEROLA MEDIO cx 15 kg",
+          "preco": 55.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 7.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.0,
-          "variacao_pct": 250.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "ALFACE HIDROPONICO pt 250 g",
-          "preco": 4.5,
-          "precos_cidades": {
-            "Foz do Iguaçu": 4.5
+            "Londrina": 55.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -139,34 +55,10 @@
           "diminuiu": false
         },
         {
-          "produto": "ALFACE AMERICANA cx 7,5 kg",
-          "preco": 60.0,
+          "produto": "ABACAXI PEROLA MEDIO un 1,5 kg",
+          "preco": 9.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 60.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 30.0,
-          "variacao_pct": 100.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "ALFACE CRESPA GRANDE cx 7 kg",
-          "preco": 40.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 40.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 25.0,
-          "variacao_pct": 60.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "ALHO IMPORTADO ROXO TP 6 A 7 cx 10 kg",
-          "preco": 180.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 180.0
+            "Cascavel": 9.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -175,34 +67,58 @@
           "diminuiu": false
         },
         {
-          "produto": "ALHO PORRO MAÇO 4 UNID mç 2 kg",
-          "preco": 16.0,
+          "produto": "ABOBRINHA VERDE EXTRA AA cx 20 kg",
+          "preco": 110.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 16.0
+            "Cascavel": 110.0
           },
           "unidade": "R$",
-          "preco_anterior": 15.0,
-          "variacao_pct": 6.67,
+          "preco_anterior": 57.0,
+          "variacao_pct": 92.98,
           "aumentou": true,
           "diminuiu": false
         },
         {
-          "produto": "ALMEIRAO C. ESPADA mç 300 g",
-          "preco": 3.0,
+          "produto": "AMEIXA PRETA IMPORTADA cx 10 kg",
+          "preco": 190.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 3.0
+            "Cascavel": 190.0
           },
           "unidade": "R$",
-          "preco_anterior": 2.0,
-          "variacao_pct": 50.0,
-          "aumentou": true,
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
           "diminuiu": false
         },
         {
           "produto": "AMEIXA VERMELHA cx 10 kg",
           "preco": 110.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 110.0
+            "Cascavel": 110.0
+          },
+          "unidade": "R$",
+          "preco_anterior": 110.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
+          "produto": "AMEIXA VERMELHA cx 18 kg",
+          "preco": 234.0,
+          "precos_cidades": {
+            "Londrina": 234.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
+          "produto": "AMEIXA VERMELHA IMPORTADA cx 10 kg",
+          "preco": 180.0,
+          "precos_cidades": {
+            "Londrina": 180.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -212,33 +128,21 @@
         },
         {
           "produto": "BANANA CATURRA PRIMEIRA cx 20 kg",
-          "preco": 55.0,
+          "preco": 70.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 55.0
+            "Cascavel": 70.0
           },
           "unidade": "R$",
-          "preco_anterior": 40.0,
-          "variacao_pct": 37.5,
+          "preco_anterior": 55.0,
+          "variacao_pct": 27.27,
           "aumentou": true,
           "diminuiu": false
         },
         {
-          "produto": "BANANA MAÇA PRIMEIRA cx 20 kg",
-          "preco": 160.0,
+          "produto": "BANANA PRATA cx 20 kg",
+          "preco": 140.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 160.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 140.0,
-          "variacao_pct": 14.29,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "BANANA TERRA cx 20 kg",
-          "preco": 160.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 160.0
+            "Cascavel": 140.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -248,105 +152,96 @@
         },
         {
           "produto": "BATATA CASCA ROSADA ESPECIAL sc 25 kg",
-          "preco": 140.0,
+          "preco": 160.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 140.0
+            "Londrina": 160.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
+          "preco_anterior": 140.0,
+          "variacao_pct": 14.29,
+          "aumentou": true,
           "diminuiu": false
         },
         {
           "produto": "BATATA COMUM ESPECIAL sc 25 kg",
-          "preco": 140.0,
+          "preco": 150.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 140.0
+            "Londrina": 150.0,
+            "Cascavel": 145.0
           },
           "unidade": "R$",
-          "preco_anterior": 130.0,
-          "variacao_pct": 7.69,
+          "preco_anterior": 140.0,
+          "variacao_pct": 7.14,
           "aumentou": true,
           "diminuiu": false
         },
         {
           "produto": "BATATA COMUM MISTA/BONECA sc 25 kg",
-          "preco": 90.0,
+          "preco": 100.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 90.0
+            "Londrina": 100.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
+          "preco_anterior": 90.0,
+          "variacao_pct": 11.11,
+          "aumentou": true,
           "diminuiu": false
         },
         {
           "produto": "BATATA DOCE ROXA EXTRA cx 20 kg",
-          "preco": 68.0,
+          "preco": 70.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 68.0
+            "Cascavel": 70.0
           },
           "unidade": "R$",
-          "preco_anterior": 60.0,
-          "variacao_pct": 13.33,
+          "preco_anterior": 68.0,
+          "variacao_pct": 2.94,
           "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "BERINJELA EXTRA AA cx 12 kg",
-          "preco": 65.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 65.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
           "diminuiu": false
         },
         {
           "produto": "BETERRABA EXTRA AA cx 20 kg",
-          "preco": 130.0,
+          "preco": 150.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 130.0
+            "Cascavel": 150.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "CARAMBOLA cx 3 kg",
-          "preco": 85.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 85.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
+          "preco_anterior": 130.0,
+          "variacao_pct": 15.38,
+          "aumentou": true,
           "diminuiu": false
         },
         {
           "produto": "CEBOLA PERA sc 20 kg",
-          "preco": 140.0,
+          "preco": 150.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 140.0
+            "Londrina": 150.0,
+            "Cascavel": 160.0
           },
           "unidade": "R$",
-          "preco_anterior": 130.0,
-          "variacao_pct": 7.69,
+          "preco_anterior": 140.0,
+          "variacao_pct": 7.14,
           "aumentou": true,
+          "diminuiu": false
+        },
+        {
+          "produto": "CEBOLA PERA IMPORTADA sc 20 kg",
+          "preco": 200.0,
+          "precos_cidades": {
+            "Londrina": 200.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
           "diminuiu": false
         },
         {
           "produto": "CEBOLA ROXA sc 20 kg",
           "preco": 200.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 200.0
+            "Londrina": 200.0,
+            "Cascavel": 170.0
           },
           "unidade": "R$",
           "preco_anterior": 200.0,
@@ -355,286 +250,34 @@
           "diminuiu": false
         },
         {
-          "produto": "CEBOLINHA  FATIADA bj 500 g",
-          "preco": 5.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 5.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 5.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "CENOURA NANTES EXTRA AA cx 20 kg",
-          "preco": 60.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 60.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
           "produto": "CEREJA IMPORTADA cx 4 kg",
-          "preco": 190.0,
+          "preco": 240.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 190.0
+            "Londrina": 240.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "CHEIRO-VERDE mç 400 g",
-          "preco": 20.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 20.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 3.0,
-          "variacao_pct": 566.67,
+          "preco_anterior": 190.0,
+          "variacao_pct": 26.32,
           "aumentou": true,
           "diminuiu": false
         },
         {
           "produto": "CHUCHU EXTRA AA cx 20 kg",
-          "preco": 47.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 47.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "COCO SECO sc 14 kg",
-          "preco": 80.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 80.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "COENTRO mç 400 g",
-          "preco": 3.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 3.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.5,
-          "variacao_pct": 20.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "COENTRO HIDROPONICO  mç 400 g",
-          "preco": 4.5,
-          "precos_cidades": {
-            "Foz do Iguaçu": 4.5
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.5,
-          "variacao_pct": 80.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "COUVE BROCOLO mç 500 g",
-          "preco": 6.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 6.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.5,
-          "variacao_pct": 140.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "COUVE CHINESA GRANDE eg 15 kg",
-          "preco": 45.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 45.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 35.0,
-          "variacao_pct": 28.57,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "COUVE FLOR GRANDE dz 24 kg",
-          "preco": 84.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 84.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "COUVE MANTEIGA mç 400 g",
-          "preco": 3.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 3.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.0,
-          "variacao_pct": 50.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "COUVE MANTEIGA FATIADA pc 300 g",
-          "preco": 4.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 4.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "ESCAROLA/CHICORIA GRANDE cx 7 kg",
-          "preco": 54.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 54.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 30.0,
-          "variacao_pct": 80.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "ESPINAFRE mç 400 g",
-          "preco": 5.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 5.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.5,
-          "variacao_pct": 100.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "ESPINAFRE HIDROPONICO  pc 300 g",
-          "preco": 5.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 5.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.5,
-          "variacao_pct": 100.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "FIGO ROXO cx 1,5 kg",
           "preco": 60.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 60.0
+            "Cascavel": 60.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "GENGIBRE PRIMEIRA cx 16 kg",
-          "preco": 75.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 75.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "GOIABA VERMELHA cx 8 kg",
-          "preco": 70.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 70.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "HORTELA bj 50 g",
-          "preco": 4.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 4.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.5,
-          "variacao_pct": 60.0,
+          "preco_anterior": 47.0,
+          "variacao_pct": 27.66,
           "aumentou": true,
           "diminuiu": false
         },
         {
-          "produto": "HORTELA   mç 200 g",
-          "preco": 3.0,
+          "produto": "COUVE BROCOLO dz 6 kg",
+          "preco": 96.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 3.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 8.0,
-          "variacao_pct": -62.5,
-          "aumentou": false,
-          "diminuiu": true
-        },
-        {
-          "produto": "INHAME-TAIA PRIMEIRA cx 20 kg",
-          "preco": 170.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 170.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 130.0,
-          "variacao_pct": 30.77,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "JILO PRIMEIRA cx 16 kg",
-          "preco": 140.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 140.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 80.0,
-          "variacao_pct": 75.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "KIWI IMPORTADO cx 10 kg",
-          "preco": 225.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 225.0
+            "Cascavel": 96.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -643,10 +286,10 @@
           "diminuiu": false
         },
         {
-          "produto": "LARANJA LIMA GRAUDA cx 20 kg",
-          "preco": 110.0,
+          "produto": "COUVE CHINESA un 1,5 kg",
+          "preco": 8.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 110.0
+            "Cascavel": 8.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -655,10 +298,10 @@
           "diminuiu": false
         },
         {
-          "produto": "LARANJA PERA GRAUDA cx 20 kg",
-          "preco": 45.0,
+          "produto": "COUVE FLOR MEDIA dz 20 kg",
+          "preco": 120.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 45.0
+            "Cascavel": 120.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -667,10 +310,35 @@
           "diminuiu": false
         },
         {
-          "produto": "LIMA PERSIA cx 10 kg",
-          "preco": 110.0,
+          "produto": "LARANJA BAHIA MEDIA cx 20 kg",
+          "preco": 130.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 110.0
+            "Cascavel": 130.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
+          "produto": "LARANJA LIMA MEDIA cx 20 kg",
+          "preco": 65.0,
+          "precos_cidades": {
+            "Londrina": 65.0,
+            "Cascavel": 124.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
+          "produto": "LARANJA PERA MEDIA cx 20 kg",
+          "preco": 50.0,
+          "precos_cidades": {
+            "Cascavel": 50.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -680,21 +348,33 @@
         },
         {
           "produto": "LIMAO SICILIANO  cx 15 kg",
-          "preco": 120.0,
+          "preco": 125.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 120.0
+            "Londrina": 125.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
+          "preco_anterior": 120.0,
+          "variacao_pct": 4.17,
+          "aumentou": true,
           "diminuiu": false
         },
         {
           "produto": "LIMAO TAHITI GRAUDO cx 23 kg",
-          "preco": 105.0,
+          "preco": 80.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 105.0
+            "Londrina": 80.0
+          },
+          "unidade": "R$",
+          "preco_anterior": 105.0,
+          "variacao_pct": -23.81,
+          "aumentou": false,
+          "diminuiu": true
+        },
+        {
+          "produto": "LIMAO TAHITI MEDIO cx 23 kg",
+          "preco": 120.0,
+          "precos_cidades": {
+            "Cascavel": 120.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -704,9 +384,21 @@
         },
         {
           "produto": "MAÇA FUJI CAT 1 TP 80 A 100 cx 18 kg",
-          "preco": 130.0,
+          "preco": 135.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 130.0
+            "Cascavel": 135.0
+          },
+          "unidade": "R$",
+          "preco_anterior": 130.0,
+          "variacao_pct": 3.85,
+          "aumentou": true,
+          "diminuiu": false
+        },
+        {
+          "produto": "MAÇA FUJI CAT 3 TP 100 A 150 cx 18 kg",
+          "preco": 85.0,
+          "precos_cidades": {
+            "Cascavel": 85.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -716,33 +408,21 @@
         },
         {
           "produto": "MAÇA GALA CAT 1 TP 80 A 100 cx 18 kg",
-          "preco": 140.0,
+          "preco": 153.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 140.0
+            "Cascavel": 153.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
+          "preco_anterior": 140.0,
+          "variacao_pct": 9.29,
+          "aumentou": true,
           "diminuiu": false
         },
         {
-          "produto": "MAÇA RED DELICIOUS TP 80 A 100 cx 19 kg",
-          "preco": 200.0,
+          "produto": "MAÇA GALA CAT 3 TP 100 A 150 cx 18 kg",
+          "preco": 112.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 200.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "MAMAO FORMOSA kg",
-          "preco": 8.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 8.0
+            "Cascavel": 112.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -752,9 +432,46 @@
         },
         {
           "produto": "MAMAO FORMOSA MADURO cx 15 kg",
-          "preco": 120.0,
+          "preco": 85.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 120.0
+            "Londrina": 85.0,
+            "Cascavel": 150.0
+          },
+          "unidade": "R$",
+          "preco_anterior": 120.0,
+          "variacao_pct": -29.17,
+          "aumentou": false,
+          "diminuiu": true
+        },
+        {
+          "produto": "MAMAO PAPAYA/HAVAI cx 8 kg",
+          "preco": 88.0,
+          "precos_cidades": {
+            "Cascavel": 88.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
+          "produto": "MANDIOQUINHA/BATATA SALSA PRIMEIRA cx 20 kg",
+          "preco": 220.0,
+          "precos_cidades": {
+            "Cascavel": 220.0
+          },
+          "unidade": "R$",
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
+          "produto": "MANGA KEITT cx 20 kg",
+          "preco": 80.0,
+          "precos_cidades": {
+            "Londrina": 80.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -764,33 +481,33 @@
         },
         {
           "produto": "MANGA TOMMY ATKING cx 20 kg",
-          "preco": 87.0,
+          "preco": 100.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 87.0
+            "Cascavel": 100.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "MANJERICAO   mç 100 g",
-          "preco": 4.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 4.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.5,
-          "variacao_pct": 60.0,
+          "preco_anterior": 87.0,
+          "variacao_pct": 14.94,
           "aumentou": true,
           "diminuiu": false
         },
         {
           "produto": "MARACUJA AZEDO cx 11 kg",
-          "preco": 170.0,
+          "preco": 160.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 170.0
+            "Londrina": 160.0
+          },
+          "unidade": "R$",
+          "preco_anterior": 170.0,
+          "variacao_pct": -5.88,
+          "aumentou": false,
+          "diminuiu": true
+        },
+        {
+          "produto": "MELAO AMARELO COMUM TP-10 cx 13 kg",
+          "preco": 65.0,
+          "precos_cidades": {
+            "Cascavel": 65.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -799,10 +516,11 @@
           "diminuiu": false
         },
         {
-          "produto": "MELANCIA REDONDA kg",
-          "preco": 3.0,
+          "produto": "MELAO AMARELO COMUM TP-8 cx 13 kg",
+          "preco": 70.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 3.0
+            "Londrina": 70.0,
+            "Cascavel": 73.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -811,22 +529,10 @@
           "diminuiu": false
         },
         {
-          "produto": "MELAO AMARELO COMUM TP-14 cx 13 kg",
-          "preco": 67.0,
+          "produto": "MELAO AMARELO REI 5 A 7 UN cx 10 kg",
+          "preco": 120.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 67.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "MILHO VERDE BANDEJA C/5 UN bj 1 kg",
-          "preco": 6.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 6.0
+            "Londrina": 120.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -836,33 +542,33 @@
         },
         {
           "produto": "MORANGO  4 BANDEJAS cx 1,2 kg",
-          "preco": 22.0,
+          "preco": 30.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 22.0
+            "Cascavel": 30.0
           },
           "unidade": "R$",
-          "preco_anterior": 20.0,
-          "variacao_pct": 10.0,
+          "preco_anterior": 22.0,
+          "variacao_pct": 36.36,
           "aumentou": true,
           "diminuiu": false
         },
         {
-          "produto": "NABO BRANCO mç 3 kg",
-          "preco": 16.0,
+          "produto": "NECTARINA NACIONAL cx 10 kg",
+          "preco": 96.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 16.0
+            "Cascavel": 96.0
           },
           "unidade": "R$",
-          "preco_anterior": 7.0,
-          "variacao_pct": 128.57,
-          "aumentou": true,
+          "preco_anterior": null,
+          "variacao_pct": null,
+          "aumentou": false,
           "diminuiu": false
         },
         {
-          "produto": "OVO VERMELHO MEDIO cx c/ 30 dz",
-          "preco": 185.0,
+          "produto": "PEPINO AODAI/SALADA EXTRA AA cx 20 kg",
+          "preco": 90.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 185.0
+            "Cascavel": 90.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -872,9 +578,21 @@
         },
         {
           "produto": "PEPINO JAPONES EXTRA AA cx 20 kg",
-          "preco": 80.0,
+          "preco": 78.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 80.0
+            "Cascavel": 78.0
+          },
+          "unidade": "R$",
+          "preco_anterior": 80.0,
+          "variacao_pct": -2.5,
+          "aumentou": false,
+          "diminuiu": true
+        },
+        {
+          "produto": "PERA IMPORTADA PACKHAM´S TP 80 A 100 cx 18 kg",
+          "preco": 170.0,
+          "precos_cidades": {
+            "Londrina": 170.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -883,10 +601,10 @@
           "diminuiu": false
         },
         {
-          "produto": "PERA IMPORTADA WILLIAMS TP 80 A 100 cx 18 kg",
-          "preco": 190.0,
+          "produto": "PESSEGO cx 10 kg",
+          "preco": 65.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 190.0
+            "Cascavel": 65.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -895,118 +613,47 @@
           "diminuiu": false
         },
         {
-          "produto": "PESSEGO cx 6 kg",
-          "preco": 54.0,
+          "produto": "PESSEGO cx 18 kg",
+          "preco": 140.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 54.0
+            "Londrina": 140.0
           },
           "unidade": "R$",
           "preco_anterior": null,
           "variacao_pct": null,
           "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "PIMENTA AMERICANA cx 12 kg",
-          "preco": 90.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 90.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "PIMENTÃO VERDE EXTRA AA cx 12 kg",
-          "preco": 70.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 70.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "PIMENTÃO VERMELHO EXTRA AA cx 12 kg",
-          "preco": 120.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 120.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "PITAIA C/12UN cx 4 kg",
-          "preco": 150.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 150.0
-          },
-          "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
-          "aumentou": false,
-          "diminuiu": false
-        },
-        {
-          "produto": "QUIABO PRIMEIRA cx 15 kg",
-          "preco": 130.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 130.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 120.0,
-          "variacao_pct": 8.33,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "RABANETE MAÇO mç 1 kg",
-          "preco": 5.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 5.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 3.0,
-          "variacao_pct": 66.67,
-          "aumentou": true,
           "diminuiu": false
         },
         {
           "produto": "REPOLHO ROXO eng 25 kg",
-          "preco": 85.0,
+          "preco": 200.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 85.0
+            "Cascavel": 200.0
           },
           "unidade": "R$",
-          "preco_anterior": 50.0,
-          "variacao_pct": 70.0,
+          "preco_anterior": 85.0,
+          "variacao_pct": 135.29,
           "aumentou": true,
           "diminuiu": false
         },
         {
           "produto": "REPOLHO VERDE GRANDE eng 25 kg",
-          "preco": 45.0,
+          "preco": 65.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 45.0
+            "Cascavel": 65.0
           },
           "unidade": "R$",
-          "preco_anterior": 40.0,
-          "variacao_pct": 12.5,
+          "preco_anterior": 45.0,
+          "variacao_pct": 44.44,
           "aumentou": true,
           "diminuiu": false
         },
         {
-          "produto": "ROMA IMPORTADA   cx 3 kg",
-          "preco": 110.0,
+          "produto": "TANGERINA MONTEN/BERGAM cx 20 kg",
+          "preco": 130.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 110.0
+            "Londrina": 130.0,
+            "Cascavel": 190.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -1015,82 +662,47 @@
           "diminuiu": false
         },
         {
-          "produto": "RUCULA mç 300 g",
-          "preco": 3.0,
+          "produto": "TANGERINA MURKOTE MEDIA cx 23 kg",
+          "preco": 85.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 3.0
+            "Londrina": 85.0,
+            "Cascavel": 173.0
           },
           "unidade": "R$",
-          "preco_anterior": 3.0,
-          "variacao_pct": 0.0,
+          "preco_anterior": null,
+          "variacao_pct": null,
           "aumentou": false,
           "diminuiu": false
-        },
-        {
-          "produto": "RUCULA HIDROPONICA mç 300 g",
-          "preco": 3.5,
-          "precos_cidades": {
-            "Foz do Iguaçu": 3.5
-          },
-          "unidade": "R$",
-          "preco_anterior": 2.5,
-          "variacao_pct": 40.0,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "SALSAO (Aipo) mç 2 kg",
-          "preco": 8.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 8.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 6.0,
-          "variacao_pct": 33.33,
-          "aumentou": true,
-          "diminuiu": false
-        },
-        {
-          "produto": "SALSINHA mç 400 g",
-          "preco": 3.0,
-          "precos_cidades": {
-            "Foz do Iguaçu": 3.0
-          },
-          "unidade": "R$",
-          "preco_anterior": 7.0,
-          "variacao_pct": -57.14,
-          "aumentou": false,
-          "diminuiu": true
-        },
-        {
-          "produto": "SALSINHA HIDROPONICA mç 300 g",
-          "preco": 3.5,
-          "precos_cidades": {
-            "Foz do Iguaçu": 3.5
-          },
-          "unidade": "R$",
-          "preco_anterior": 7.0,
-          "variacao_pct": -50.0,
-          "aumentou": false,
-          "diminuiu": true
         },
         {
           "produto": "TOMATE LONGA VIDA EXTRA A cx 20 kg",
-          "preco": 290.0,
+          "preco": 200.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 290.0
+            "Cascavel": 200.0
           },
           "unidade": "R$",
-          "preco_anterior": 200.0,
-          "variacao_pct": 45.0,
-          "aumentou": true,
-          "diminuiu": false
+          "preco_anterior": 290.0,
+          "variacao_pct": -31.03,
+          "aumentou": false,
+          "diminuiu": true
         },
         {
           "produto": "TOMATE LONGA VIDA EXTRA AA cx 20 kg",
           "preco": 280.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 280.0
+            "Cascavel": 280.0
+          },
+          "unidade": "R$",
+          "preco_anterior": 280.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
+          "diminuiu": false
+        },
+        {
+          "produto": "TOMATE SALADETE EXTRA AA cx 20 kg",
+          "preco": 290.0,
+          "precos_cidades": {
+            "Cascavel": 290.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -1100,21 +712,21 @@
         },
         {
           "produto": "UVA BENITAKE NACIONAL cx 8 kg",
-          "preco": 96.0,
+          "preco": 92.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 96.0
+            "Cascavel": 92.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
+          "preco_anterior": 96.0,
+          "variacao_pct": -4.17,
           "aumentou": false,
-          "diminuiu": false
+          "diminuiu": true
         },
         {
-          "produto": "UVA ITALIA NACIONAL cx 8 kg",
-          "preco": 96.0,
+          "produto": "UVA BRASIL/CENTENIA NACIONAL cx 8 kg",
+          "preco": 92.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 96.0
+            "Cascavel": 92.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -1124,21 +736,21 @@
         },
         {
           "produto": "UVA NIAGARA ROSADA cx 8 kg",
-          "preco": 96.0,
+          "preco": 92.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 96.0
+            "Cascavel": 92.0
           },
           "unidade": "R$",
-          "preco_anterior": null,
-          "variacao_pct": null,
+          "preco_anterior": 96.0,
+          "variacao_pct": -4.17,
           "aumentou": false,
-          "diminuiu": false
+          "diminuiu": true
         },
         {
-          "produto": "VAGEM MACARRAO EXTRA AA cx 15 kg",
-          "preco": 160.0,
+          "produto": "UVA THOMPSON NACIONAL cx 5 kg",
+          "preco": 94.0,
           "precos_cidades": {
-            "Foz do Iguaçu": 160.0
+            "Cascavel": 94.0
           },
           "unidade": "R$",
           "preco_anterior": null,
@@ -1148,226 +760,124 @@
         }
       ],
       "fonte": "https://celepar7.pr.gov.br/ceasa/hoje.asp",
-      "total_produtos": 95,
-      "total_aumentos": 35,
-      "total_diminuicoes": 4,
+      "total_produtos": 62,
+      "total_aumentos": 18,
+      "total_diminuicoes": 8,
       "aumentos": [
         {
-          "produto": "CHEIRO-VERDE mç 400 g",
-          "preco": 20.0,
-          "preco_anterior": 3.0,
-          "variacao_pct": 566.67
-        },
-        {
-          "produto": "ALECRIM MAÇO mç 200 g",
-          "preco": 7.0,
-          "preco_anterior": 2.0,
-          "variacao_pct": 250.0
-        },
-        {
-          "produto": "COUVE BROCOLO mç 500 g",
-          "preco": 6.0,
-          "preco_anterior": 2.5,
-          "variacao_pct": 140.0
-        },
-        {
-          "produto": "NABO BRANCO mç 3 kg",
-          "preco": 16.0,
-          "preco_anterior": 7.0,
-          "variacao_pct": 128.57
-        },
-        {
-          "produto": "ALFACE AMERICANA cx 7,5 kg",
-          "preco": 60.0,
-          "preco_anterior": 30.0,
-          "variacao_pct": 100.0
-        },
-        {
-          "produto": "ESPINAFRE mç 400 g",
-          "preco": 5.0,
-          "preco_anterior": 2.5,
-          "variacao_pct": 100.0
-        },
-        {
-          "produto": "ESPINAFRE HIDROPONICO  pc 300 g",
-          "preco": 5.0,
-          "preco_anterior": 2.5,
-          "variacao_pct": 100.0
-        },
-        {
-          "produto": "COENTRO HIDROPONICO  mç 400 g",
-          "preco": 4.5,
-          "preco_anterior": 2.5,
-          "variacao_pct": 80.0
-        },
-        {
-          "produto": "ESCAROLA/CHICORIA GRANDE cx 7 kg",
-          "preco": 54.0,
-          "preco_anterior": 30.0,
-          "variacao_pct": 80.0
-        },
-        {
-          "produto": "JILO PRIMEIRA cx 16 kg",
-          "preco": 140.0,
-          "preco_anterior": 80.0,
-          "variacao_pct": 75.0
-        },
-        {
           "produto": "REPOLHO ROXO eng 25 kg",
-          "preco": 85.0,
-          "preco_anterior": 50.0,
-          "variacao_pct": 70.0
+          "preco": 200.0,
+          "preco_anterior": 85.0,
+          "variacao_pct": 135.29
         },
         {
-          "produto": "RABANETE MAÇO mç 1 kg",
-          "preco": 5.0,
-          "preco_anterior": 3.0,
-          "variacao_pct": 66.67
+          "produto": "ABOBRINHA VERDE EXTRA AA cx 20 kg",
+          "preco": 110.0,
+          "preco_anterior": 57.0,
+          "variacao_pct": 92.98
         },
         {
-          "produto": "ALFACE CRESPA GRANDE cx 7 kg",
-          "preco": 40.0,
-          "preco_anterior": 25.0,
-          "variacao_pct": 60.0
+          "produto": "REPOLHO VERDE GRANDE eng 25 kg",
+          "preco": 65.0,
+          "preco_anterior": 45.0,
+          "variacao_pct": 44.44
         },
         {
-          "produto": "HORTELA bj 50 g",
-          "preco": 4.0,
-          "preco_anterior": 2.5,
-          "variacao_pct": 60.0
+          "produto": "MORANGO  4 BANDEJAS cx 1,2 kg",
+          "preco": 30.0,
+          "preco_anterior": 22.0,
+          "variacao_pct": 36.36
         },
         {
-          "produto": "MANJERICAO   mç 100 g",
-          "preco": 4.0,
-          "preco_anterior": 2.5,
-          "variacao_pct": 60.0
+          "produto": "ABACATE MARGARIDA cx 20 kg",
+          "preco": 96.0,
+          "preco_anterior": 75.0,
+          "variacao_pct": 28.0
         },
         {
-          "produto": "ALMEIRAO C. ESPADA mç 300 g",
-          "preco": 3.0,
-          "preco_anterior": 2.0,
-          "variacao_pct": 50.0
-        },
-        {
-          "produto": "COUVE MANTEIGA mç 400 g",
-          "preco": 3.0,
-          "preco_anterior": 2.0,
-          "variacao_pct": 50.0
-        },
-        {
-          "produto": "TOMATE LONGA VIDA EXTRA A cx 20 kg",
-          "preco": 290.0,
-          "preco_anterior": 200.0,
-          "variacao_pct": 45.0
-        },
-        {
-          "produto": "AGRIÃO HIDROPONICO pc 300 g",
-          "preco": 3.5,
-          "preco_anterior": 2.5,
-          "variacao_pct": 40.0
-        },
-        {
-          "produto": "RUCULA HIDROPONICA mç 300 g",
-          "preco": 3.5,
-          "preco_anterior": 2.5,
-          "variacao_pct": 40.0
+          "produto": "CHUCHU EXTRA AA cx 20 kg",
+          "preco": 60.0,
+          "preco_anterior": 47.0,
+          "variacao_pct": 27.66
         },
         {
           "produto": "BANANA CATURRA PRIMEIRA cx 20 kg",
-          "preco": 55.0,
-          "preco_anterior": 40.0,
-          "variacao_pct": 37.5
+          "preco": 70.0,
+          "preco_anterior": 55.0,
+          "variacao_pct": 27.27
         },
         {
-          "produto": "SALSAO (Aipo) mç 2 kg",
-          "preco": 8.0,
-          "preco_anterior": 6.0,
-          "variacao_pct": 33.33
+          "produto": "CEREJA IMPORTADA cx 4 kg",
+          "preco": 240.0,
+          "preco_anterior": 190.0,
+          "variacao_pct": 26.32
         },
         {
-          "produto": "INHAME-TAIA PRIMEIRA cx 20 kg",
-          "preco": 170.0,
+          "produto": "BETERRABA EXTRA AA cx 20 kg",
+          "preco": 150.0,
           "preco_anterior": 130.0,
-          "variacao_pct": 30.77
+          "variacao_pct": 15.38
         },
         {
-          "produto": "COUVE CHINESA GRANDE eg 15 kg",
-          "preco": 45.0,
-          "preco_anterior": 35.0,
-          "variacao_pct": 28.57
+          "produto": "MANGA TOMMY ATKING cx 20 kg",
+          "preco": 100.0,
+          "preco_anterior": 87.0,
+          "variacao_pct": 14.94
         },
         {
-          "produto": "ABOBORA HOKAIDO/KABOTIA sc 20 kg",
-          "preco": 78.0,
-          "preco_anterior": 65.0,
-          "variacao_pct": 20.0
-        },
-        {
-          "produto": "AGRIAO mç 400 g",
-          "preco": 3.0,
-          "preco_anterior": 2.5,
-          "variacao_pct": 20.0
-        },
-        {
-          "produto": "COENTRO mç 400 g",
-          "preco": 3.0,
-          "preco_anterior": 2.5,
-          "variacao_pct": 20.0
-        },
-        {
-          "produto": "BANANA MAÇA PRIMEIRA cx 20 kg",
+          "produto": "BATATA CASCA ROSADA ESPECIAL sc 25 kg",
           "preco": 160.0,
           "preco_anterior": 140.0,
           "variacao_pct": 14.29
         },
         {
-          "produto": "BATATA DOCE ROXA EXTRA cx 20 kg",
-          "preco": 68.0,
-          "preco_anterior": 60.0,
-          "variacao_pct": 13.33
+          "produto": "BATATA COMUM MISTA/BONECA sc 25 kg",
+          "preco": 100.0,
+          "preco_anterior": 90.0,
+          "variacao_pct": 11.11
         },
         {
-          "produto": "REPOLHO VERDE GRANDE eng 25 kg",
-          "preco": 45.0,
-          "preco_anterior": 40.0,
-          "variacao_pct": 12.5
-        },
-        {
-          "produto": "MORANGO  4 BANDEJAS cx 1,2 kg",
-          "preco": 22.0,
-          "preco_anterior": 20.0,
-          "variacao_pct": 10.0
-        },
-        {
-          "produto": "QUIABO PRIMEIRA cx 15 kg",
-          "preco": 130.0,
-          "preco_anterior": 120.0,
-          "variacao_pct": 8.33
+          "produto": "MAÇA GALA CAT 1 TP 80 A 100 cx 18 kg",
+          "preco": 153.0,
+          "preco_anterior": 140.0,
+          "variacao_pct": 9.29
         },
         {
           "produto": "BATATA COMUM ESPECIAL sc 25 kg",
-          "preco": 140.0,
-          "preco_anterior": 130.0,
-          "variacao_pct": 7.69
+          "preco": 150.0,
+          "preco_anterior": 140.0,
+          "variacao_pct": 7.14
         },
         {
           "produto": "CEBOLA PERA sc 20 kg",
-          "preco": 140.0,
-          "preco_anterior": 130.0,
-          "variacao_pct": 7.69
+          "preco": 150.0,
+          "preco_anterior": 140.0,
+          "variacao_pct": 7.14
         },
         {
-          "produto": "ALHO PORRO MAÇO 4 UNID mç 2 kg",
-          "preco": 16.0,
-          "preco_anterior": 15.0,
-          "variacao_pct": 6.67
+          "produto": "LIMAO SICILIANO  cx 15 kg",
+          "preco": 125.0,
+          "preco_anterior": 120.0,
+          "variacao_pct": 4.17
+        },
+        {
+          "produto": "MAÇA FUJI CAT 1 TP 80 A 100 cx 18 kg",
+          "preco": 135.0,
+          "preco_anterior": 130.0,
+          "variacao_pct": 3.85
+        },
+        {
+          "produto": "BATATA DOCE ROXA EXTRA cx 20 kg",
+          "preco": 70.0,
+          "preco_anterior": 68.0,
+          "variacao_pct": 2.94
         }
       ]
     },
     {
       "estado": "SC",
       "nome": "CEASA Santa Catarina",
-      "data": "02/12/2026",
+      "data": "04/12/2026",
       "cotacoes": [
         {
           "produto": "ABACATE",
@@ -1382,24 +892,24 @@
         },
         {
           "produto": "ABACAXI",
-          "preco": 6.0,
+          "preco": 5.5,
           "preco_min": 5.0,
           "preco_max": 6.0,
           "unidade": "R$",
           "preco_anterior": 6.0,
-          "variacao_pct": 0.0,
+          "variacao_pct": -8.33,
           "aumentou": false,
-          "diminuiu": false
+          "diminuiu": true
         },
         {
           "produto": "ABOBORA ABOBRINHA ITALIANA",
-          "preco": 35.0,
-          "preco_min": 35.0,
-          "preco_max": 40.0,
+          "preco": 50.0,
+          "preco_min": 40.0,
+          "preco_max": 50.0,
           "unidade": "R$",
           "preco_anterior": 35.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
+          "variacao_pct": 42.86,
+          "aumentou": true,
           "diminuiu": false
         },
         {
@@ -1591,14 +1101,14 @@
         },
         {
           "produto": "AMEIXA",
-          "preco": 120.0,
-          "preco_min": 110.0,
+          "preco": 100.0,
+          "preco_min": 80.0,
           "preco_max": 120.0,
           "unidade": "R$",
           "preco_anterior": 120.0,
-          "variacao_pct": 0.0,
+          "variacao_pct": -16.67,
           "aumentou": false,
-          "diminuiu": false
+          "diminuiu": true
         },
         {
           "produto": "AMENDOIM COM CASCA",
@@ -1691,7 +1201,7 @@
         {
           "produto": "BANANA BRANCO(A)",
           "preco": 70.0,
-          "preco_min": 65.0,
+          "preco_min": 70.0,
           "preco_max": 70.0,
           "unidade": "R$",
           "preco_anterior": 70.0,
@@ -1702,7 +1212,7 @@
         {
           "produto": "BANANA CATURRA",
           "preco": 50.0,
-          "preco_min": 45.0,
+          "preco_min": 50.0,
           "preco_max": 50.0,
           "unidade": "R$",
           "preco_anterior": 50.0,
@@ -1725,7 +1235,7 @@
           "produto": "BANANA MAÇA",
           "preco": 180.0,
           "preco_min": 175.0,
-          "preco_max": 180.0,
+          "preco_max": 216.0,
           "unidade": "R$",
           "preco_anterior": 180.0,
           "variacao_pct": 0.0,
@@ -1778,14 +1288,14 @@
         },
         {
           "produto": "BATATA DOCE PAULISTA",
-          "preco": 70.0,
+          "preco": 65.0,
           "preco_min": 60.0,
-          "preco_max": 75.0,
+          "preco_max": 70.0,
           "unidade": "R$",
           "preco_anterior": 70.0,
-          "variacao_pct": 0.0,
+          "variacao_pct": -7.14,
           "aumentou": false,
-          "diminuiu": false
+          "diminuiu": true
         },
         {
           "produto": "BATATA IACON COMERCIAL",
@@ -1804,10 +1314,10 @@
           "preco_min": 75.0,
           "preco_max": 85.0,
           "unidade": "R$",
-          "preco_anterior": 85.0,
-          "variacao_pct": -5.88,
+          "preco_anterior": 80.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "BATATA INGLESA MINI",
@@ -1867,7 +1377,7 @@
         {
           "produto": "BERINJELA",
           "preco": 50.0,
-          "preco_min": 45.0,
+          "preco_min": 50.0,
           "preco_max": 60.0,
           "unidade": "R$",
           "preco_anterior": 50.0,
@@ -2108,13 +1618,13 @@
         },
         {
           "produto": "CENOURA",
-          "preco": 55.0,
-          "preco_min": 50.0,
+          "preco": 65.0,
+          "preco_min": 65.0,
           "preco_max": 70.0,
           "unidade": "R$",
           "preco_anterior": 55.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
+          "variacao_pct": 18.18,
+          "aumentou": true,
           "diminuiu": false
         },
         {
@@ -2142,12 +1652,12 @@
         {
           "produto": "CHUCHU",
           "preco": 50.0,
-          "preco_min": 40.0,
-          "preco_max": 60.0,
+          "preco_min": 45.0,
+          "preco_max": 50.0,
           "unidade": "R$",
-          "preco_anterior": 40.0,
-          "variacao_pct": 25.0,
-          "aumentou": true,
+          "preco_anterior": 50.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -2288,10 +1798,10 @@
           "preco_min": 330.0,
           "preco_max": 360.0,
           "unidade": "R$",
-          "preco_anterior": 360.0,
-          "variacao_pct": -8.33,
+          "preco_anterior": 330.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "FEIJÃO CARIOCA",
@@ -2321,10 +1831,10 @@
           "preco_min": 230.0,
           "preco_max": 240.0,
           "unidade": "R$",
-          "preco_anterior": 250.0,
-          "variacao_pct": -4.0,
+          "preco_anterior": 240.0,
+          "variacao_pct": 0.0,
           "aumentou": false,
-          "diminuiu": true
+          "diminuiu": false
         },
         {
           "produto": "FIGO ROXA(O)",
@@ -2527,7 +2037,7 @@
         {
           "produto": "LARANJA PERA",
           "preco": 55.0,
-          "preco_min": 55.0,
+          "preco_min": 50.0,
           "preco_max": 60.0,
           "unidade": "R$",
           "preco_anterior": 55.0,
@@ -2552,9 +2062,9 @@
           "preco_min": 60.0,
           "preco_max": 80.0,
           "unidade": "R$",
-          "preco_anterior": 60.0,
-          "variacao_pct": 16.67,
-          "aumentou": true,
+          "preco_anterior": 70.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -2570,35 +2080,35 @@
         },
         {
           "produto": "LIMÃO THAITI",
-          "preco": 115.0,
-          "preco_min": 115.0,
-          "preco_max": 120.0,
+          "preco": 100.0,
+          "preco_min": 90.0,
+          "preco_max": 105.0,
           "unidade": "R$",
           "preco_anterior": 115.0,
-          "variacao_pct": 0.0,
+          "variacao_pct": -13.04,
           "aumentou": false,
-          "diminuiu": false
+          "diminuiu": true
         },
         {
           "produto": "MAMÃO FORMOSA",
-          "preco": 90.0,
+          "preco": 84.0,
           "preco_min": 78.0,
           "preco_max": 90.0,
           "unidade": "R$",
           "preco_anterior": 90.0,
-          "variacao_pct": 0.0,
+          "variacao_pct": -6.67,
           "aumentou": false,
-          "diminuiu": false
+          "diminuiu": true
         },
         {
           "produto": "MAMÃO PAPAYA - HAWAI",
-          "preco": 70.0,
+          "preco": 75.0,
           "preco_min": 65.0,
-          "preco_max": 70.0,
+          "preco_max": 80.0,
           "unidade": "R$",
           "preco_anterior": 70.0,
-          "variacao_pct": 0.0,
-          "aumentou": false,
+          "variacao_pct": 7.14,
+          "aumentou": true,
           "diminuiu": false
         },
         {
@@ -2669,12 +2179,12 @@
         },
         {
           "produto": "MARACUJÁ AZEDO",
-          "preco": 160.0,
+          "preco": 170.0,
           "preco_min": 150.0,
-          "preco_max": 170.0,
+          "preco_max": 175.0,
           "unidade": "R$",
-          "preco_anterior": 150.0,
-          "variacao_pct": 6.67,
+          "preco_anterior": 160.0,
+          "variacao_pct": 6.25,
           "aumentou": true,
           "diminuiu": false
         },
@@ -2937,9 +2447,9 @@
           "preco_min": 160.0,
           "preco_max": 180.0,
           "unidade": "R$",
-          "preco_anterior": 160.0,
-          "variacao_pct": 6.25,
-          "aumentou": true,
+          "preco_anterior": 170.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -2948,9 +2458,9 @@
           "preco_min": 250.0,
           "preco_max": 320.0,
           "unidade": "R$",
-          "preco_anterior": 260.0,
-          "variacao_pct": 7.69,
-          "aumentou": true,
+          "preco_anterior": 280.0,
+          "variacao_pct": 0.0,
+          "aumentou": false,
           "diminuiu": false
         },
         {
@@ -3065,14 +2575,14 @@
         },
         {
           "produto": "PEPINO SALADA",
-          "preco": 50.0,
+          "preco": 40.0,
           "preco_min": 40.0,
-          "preco_max": 50.0,
+          "preco_max": 45.0,
           "unidade": "R$",
-          "preco_anterior": 45.0,
-          "variacao_pct": 11.11,
-          "aumentou": true,
-          "diminuiu": false
+          "preco_anterior": 50.0,
+          "variacao_pct": -20.0,
+          "aumentou": false,
+          "diminuiu": true
         },
         {
           "produto": "PERA",
@@ -3396,7 +2906,7 @@
         {
           "produto": "TANGERINA",
           "preco": 130.0,
-          "preco_min": 130.0,
+          "preco_min": 120.0,
           "preco_max": 150.0,
           "unidade": "R$",
           "preco_anterior": 130.0,
@@ -3407,7 +2917,7 @@
         {
           "produto": "TANGERINA MURGOT",
           "preco": 130.0,
-          "preco_min": 125.0,
+          "preco_min": 130.0,
           "preco_max": 130.0,
           "unidade": "R$",
           "preco_anterior": 130.0,
@@ -3439,23 +2949,23 @@
         },
         {
           "produto": "TOMATE ITALIANO",
-          "preco": 210.0,
-          "preco_min": 200.0,
-          "preco_max": 240.0,
+          "preco": 200.0,
+          "preco_min": 180.0,
+          "preco_max": 200.0,
           "unidade": "R$",
           "preco_anterior": 210.0,
-          "variacao_pct": 0.0,
+          "variacao_pct": -4.76,
           "aumentou": false,
-          "diminuiu": false
+          "diminuiu": true
         },
         {
           "produto": "TOMATE LONGA VIDA",
-          "preco": 170.0,
-          "preco_min": 160.0,
-          "preco_max": 180.0,
+          "preco": 140.0,
+          "preco_min": 140.0,
+          "preco_max": 150.0,
           "unidade": "R$",
-          "preco_anterior": 180.0,
-          "variacao_pct": -5.56,
+          "preco_anterior": 170.0,
+          "variacao_pct": -17.65,
           "aumentou": false,
           "diminuiu": true
         },
@@ -3605,41 +3115,29 @@
       ],
       "fonte": "https://www.ceasa.sc.gov.br/index.php/cotacao-de-precos",
       "total_produtos": 203,
-      "total_aumentos": 6,
-      "total_diminuicoes": 4,
+      "total_aumentos": 4,
+      "total_diminuicoes": 8,
       "aumentos": [
         {
-          "produto": "CHUCHU",
+          "produto": "ABOBORA ABOBRINHA ITALIANA",
           "preco": 50.0,
-          "preco_anterior": 40.0,
-          "variacao_pct": 25.0
+          "preco_anterior": 35.0,
+          "variacao_pct": 42.86
         },
         {
-          "produto": "LIMÃO",
-          "preco": 70.0,
-          "preco_anterior": 60.0,
-          "variacao_pct": 16.67
+          "produto": "CENOURA",
+          "preco": 65.0,
+          "preco_anterior": 55.0,
+          "variacao_pct": 18.18
         },
         {
-          "produto": "PEPINO SALADA",
-          "preco": 50.0,
-          "preco_anterior": 45.0,
-          "variacao_pct": 11.11
-        },
-        {
-          "produto": "OVOS CAIPIRA",
-          "preco": 280.0,
-          "preco_anterior": 260.0,
-          "variacao_pct": 7.69
+          "produto": "MAMÃO PAPAYA - HAWAI",
+          "preco": 75.0,
+          "preco_anterior": 70.0,
+          "variacao_pct": 7.14
         },
         {
           "produto": "MARACUJÁ AZEDO",
-          "preco": 160.0,
-          "preco_anterior": 150.0,
-          "variacao_pct": 6.67
-        },
-        {
-          "produto": "OVOS BRANCO(A)",
           "preco": 170.0,
           "preco_anterior": 160.0,
           "variacao_pct": 6.25
@@ -3649,7 +3147,7 @@
     {
       "estado": "RS",
       "nome": "CEASA Rio Grande do Sul",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "cotacoes": [],
       "erro": "Não foi possível encontrar planilha de cotações",
       "fonte": "https://ceasa.rs.gov.br/cotacoes-de-precos",

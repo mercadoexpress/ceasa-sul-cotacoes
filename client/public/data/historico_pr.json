@@ -3,323 +3,6 @@
     "data": "22/10/2026",
     "cotacoes": [
       {
-        "produto": "ABACAXI HAVAI GRAUDO cx 18 kg",
-        "preco": 63.0,
-        "precos_cidades": {
-          "Londrina": 63.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 65.0,
-        "variacao_pct": -3.08,
-        "aumentou": false,
-        "diminuiu": true
-      },
-      {
-        "produto": "ABACAXI HAVAI MEDIO cx 18 kg",
-        "preco": 58.0,
-        "precos_cidades": {
-          "Londrina": 58.0
-        },
-        "unidade": "R$",
-        "preco_anterior": null,
-        "variacao_pct": null,
-        "aumentou": false,
-        "diminuiu": false
-      },
-      {
-        "produto": "ABACAXI PEROLA GRAUDO cx 15 kg",
-        "preco": 60.0,
-        "precos_cidades": {
-          "Londrina": 60.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 65.0,
-        "variacao_pct": -7.69,
-        "aumentou": false,
-        "diminuiu": true
-      },
-      {
-        "produto": "ABACAXI PEROLA MEDIO cx 15 kg",
-        "preco": 55.0,
-        "precos_cidades": {
-          "Londrina": 55.0
-        },
-        "unidade": "R$",
-        "preco_anterior": null,
-        "variacao_pct": null,
-        "aumentou": false,
-        "diminuiu": false
-      },
-      {
-        "produto": "BATATA COMUM ESPECIAL sc 25 kg",
-        "preco": 100.0,
-        "precos_cidades": {
-          "Londrina": 100.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 90.0,
-        "variacao_pct": 11.11,
-        "aumentou": true,
-        "diminuiu": false
-      },
-      {
-        "produto": "BATATA COMUM MISTA/BONECA sc 25 kg",
-        "preco": 75.0,
-        "precos_cidades": {
-          "Londrina": 75.0
-        },
-        "unidade": "R$",
-        "preco_anterior": null,
-        "variacao_pct": null,
-        "aumentou": false,
-        "diminuiu": false
-      },
-      {
-        "produto": "BATATA COMUM PRIMEIRINHA sc 25 kg",
-        "preco": 90.0,
-        "precos_cidades": {
-          "Londrina": 90.0
-        },
-        "unidade": "R$",
-        "preco_anterior": null,
-        "variacao_pct": null,
-        "aumentou": false,
-        "diminuiu": false
-      },
-      {
-        "produto": "BROTO DE FEIJÃO/MOYASHI PACOTE pc 500 g",
-        "preco": 9.0,
-        "precos_cidades": {
-          "Londrina": 9.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 6.0,
-        "variacao_pct": 50.0,
-        "aumentou": true,
-        "diminuiu": false
-      },
-      {
-        "produto": "CHUCHU EXTRA A cx 20 kg",
-        "preco": 20.0,
-        "precos_cidades": {
-          "Londrina": 20.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 25.0,
-        "variacao_pct": -20.0,
-        "aumentou": false,
-        "diminuiu": true
-      },
-      {
-        "produto": "CHUCHU EXTRA AA cx 20 kg",
-        "preco": 40.0,
-        "precos_cidades": {
-          "Londrina": 40.0
-        },
-        "unidade": "R$",
-        "preco_anterior": null,
-        "variacao_pct": null,
-        "aumentou": false,
-        "diminuiu": false
-      },
-      {
-        "produto": "COCO SECO sc 14 kg",
-        "preco": 66.0,
-        "precos_cidades": {
-          "Londrina": 66.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 70.0,
-        "variacao_pct": -5.71,
-        "aumentou": false,
-        "diminuiu": true
-      },
-      {
-        "produto": "LARANJA PERA MEDIA cx 20 kg",
-        "preco": 30.0,
-        "precos_cidades": {
-          "Londrina": 30.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 50.0,
-        "variacao_pct": -40.0,
-        "aumentou": false,
-        "diminuiu": true
-      },
-      {
-        "produto": "MAÇA FUJI CAT 1 TP 80 A 100 cx 18 kg",
-        "preco": 130.0,
-        "precos_cidades": {
-          "Londrina": 130.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 120.0,
-        "variacao_pct": 8.33,
-        "aumentou": true,
-        "diminuiu": false
-      },
-      {
-        "produto": "MAÇA FUJI CAT 3 TP 100 A 150 cx 18 kg",
-        "preco": 70.0,
-        "precos_cidades": {
-          "Londrina": 70.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 87.5,
-        "variacao_pct": -20.0,
-        "aumentou": false,
-        "diminuiu": true
-      },
-      {
-        "produto": "MAÇA GALA CAT 1 TP 80 A 100 cx 18 kg",
-        "preco": 140.0,
-        "precos_cidades": {
-          "Londrina": 140.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 130.0,
-        "variacao_pct": 7.69,
-        "aumentou": true,
-        "diminuiu": false
-      },
-      {
-        "produto": "MANGA PALMER cx 20 kg",
-        "preco": 75.0,
-        "precos_cidades": {
-          "Londrina": 75.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 70.0,
-        "variacao_pct": 7.14,
-        "aumentou": true,
-        "diminuiu": false
-      },
-      {
-        "produto": "MANGA TOMMY ATKING cx 20 kg",
-        "preco": 65.0,
-        "precos_cidades": {
-          "Londrina": 65.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 60.0,
-        "variacao_pct": 8.33,
-        "aumentou": true,
-        "diminuiu": false
-      },
-      {
-        "produto": "MARACUJA AZEDO cx 11 kg",
-        "preco": 140.0,
-        "precos_cidades": {
-          "Londrina": 140.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 165.0,
-        "variacao_pct": -15.15,
-        "aumentou": false,
-        "diminuiu": true
-      },
-      {
-        "produto": "MELANCIA REDONDA kg",
-        "preco": 2.2,
-        "precos_cidades": {
-          "Londrina": 2.2
-        },
-        "unidade": "R$",
-        "preco_anterior": 2.5,
-        "variacao_pct": -12.0,
-        "aumentou": false,
-        "diminuiu": true
-      },
-      {
-        "produto": "MELAO AMARELO COMUM TP-10 cx 13 kg",
-        "preco": 75.0,
-        "precos_cidades": {
-          "Londrina": 75.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 75.0,
-        "variacao_pct": 0.0,
-        "aumentou": false,
-        "diminuiu": false
-      },
-      {
-        "produto": "MELAO AMARELO COMUM TP-14 cx 13 kg",
-        "preco": 80.0,
-        "precos_cidades": {
-          "Londrina": 80.0
-        },
-        "unidade": "R$",
-        "preco_anterior": null,
-        "variacao_pct": null,
-        "aumentou": false,
-        "diminuiu": false
-      },
-      {
-        "produto": "MELAO AMARELO COMUM TP-8 cx 13 kg",
-        "preco": 85.0,
-        "precos_cidades": {
-          "Londrina": 85.0
-        },
-        "unidade": "R$",
-        "preco_anterior": null,
-        "variacao_pct": null,
-        "aumentou": false,
-        "diminuiu": false
-      },
-      {
-        "produto": "MELAO AMARELO REI 5 A 7 UN cx 10 kg",
-        "preco": 120.0,
-        "precos_cidades": {
-          "Londrina": 120.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 120.0,
-        "variacao_pct": 0.0,
-        "aumentou": false,
-        "diminuiu": false
-      },
-      {
-        "produto": "PESSEGO cx 18 kg",
-        "preco": 240.0,
-        "precos_cidades": {
-          "Londrina": 240.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 150.0,
-        "variacao_pct": 60.0,
-        "aumentou": true,
-        "diminuiu": false
-      },
-      {
-        "produto": "TANGERINA MURKOTE MEDIA cx 23 kg",
-        "preco": 85.0,
-        "precos_cidades": {
-          "Londrina": 85.0
-        },
-        "unidade": "R$",
-        "preco_anterior": 144.0,
-        "variacao_pct": -40.97,
-        "aumentou": false,
-        "diminuiu": true
-      },
-      {
-        "produto": "UVA CRINSON NACIONAL cx 5 kg",
-        "preco": 115.0,
-        "precos_cidades": {
-          "Londrina": 115.0
-        },
-        "unidade": "R$",
-        "preco_anterior": null,
-        "variacao_pct": null,
-        "aumentou": false,
-        "diminuiu": false
-      }
-    ]
-  },
-  {
-    "data": "22/10/2026",
-    "cotacoes": [
-      {
         "produto": "ABACATE BREDA  cx 20 kg",
         "preco": 120.0,
         "precos_cidades": {
@@ -56907,6 +56590,763 @@
         "preco": 160.0,
         "precos_cidades": {
           "Foz do Iguaçu": 160.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      }
+    ]
+  },
+  {
+    "data": "03/12/2026",
+    "cotacoes": [
+      {
+        "produto": "ABACATE BREDA  cx 20 kg",
+        "preco": 135.0,
+        "precos_cidades": {
+          "Londrina": 135.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "ABACATE MARGARIDA cx 20 kg",
+        "preco": 96.0,
+        "precos_cidades": {
+          "Cascavel": 96.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 75.0,
+        "variacao_pct": 28.0,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "ABACAXI PEROLA GRAUDO cx 15 kg",
+        "preco": 65.0,
+        "precos_cidades": {
+          "Londrina": 65.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 85.0,
+        "variacao_pct": -23.53,
+        "aumentou": false,
+        "diminuiu": true
+      },
+      {
+        "produto": "ABACAXI PEROLA MEDIO cx 15 kg",
+        "preco": 55.0,
+        "precos_cidades": {
+          "Londrina": 55.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "ABACAXI PEROLA MEDIO un 1,5 kg",
+        "preco": 9.0,
+        "precos_cidades": {
+          "Cascavel": 9.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "ABOBRINHA VERDE EXTRA AA cx 20 kg",
+        "preco": 110.0,
+        "precos_cidades": {
+          "Cascavel": 110.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 57.0,
+        "variacao_pct": 92.98,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "AMEIXA PRETA IMPORTADA cx 10 kg",
+        "preco": 190.0,
+        "precos_cidades": {
+          "Cascavel": 190.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "AMEIXA VERMELHA cx 10 kg",
+        "preco": 110.0,
+        "precos_cidades": {
+          "Cascavel": 110.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 110.0,
+        "variacao_pct": 0.0,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "AMEIXA VERMELHA cx 18 kg",
+        "preco": 234.0,
+        "precos_cidades": {
+          "Londrina": 234.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "AMEIXA VERMELHA IMPORTADA cx 10 kg",
+        "preco": 180.0,
+        "precos_cidades": {
+          "Londrina": 180.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "BANANA CATURRA PRIMEIRA cx 20 kg",
+        "preco": 70.0,
+        "precos_cidades": {
+          "Cascavel": 70.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 55.0,
+        "variacao_pct": 27.27,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "BANANA PRATA cx 20 kg",
+        "preco": 140.0,
+        "precos_cidades": {
+          "Cascavel": 140.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "BATATA CASCA ROSADA ESPECIAL sc 25 kg",
+        "preco": 160.0,
+        "precos_cidades": {
+          "Londrina": 160.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 140.0,
+        "variacao_pct": 14.29,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "BATATA COMUM ESPECIAL sc 25 kg",
+        "preco": 150.0,
+        "precos_cidades": {
+          "Londrina": 150.0,
+          "Cascavel": 145.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 140.0,
+        "variacao_pct": 7.14,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "BATATA COMUM MISTA/BONECA sc 25 kg",
+        "preco": 100.0,
+        "precos_cidades": {
+          "Londrina": 100.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 90.0,
+        "variacao_pct": 11.11,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "BATATA DOCE ROXA EXTRA cx 20 kg",
+        "preco": 70.0,
+        "precos_cidades": {
+          "Cascavel": 70.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 68.0,
+        "variacao_pct": 2.94,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "BETERRABA EXTRA AA cx 20 kg",
+        "preco": 150.0,
+        "precos_cidades": {
+          "Cascavel": 150.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 130.0,
+        "variacao_pct": 15.38,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "CEBOLA PERA sc 20 kg",
+        "preco": 150.0,
+        "precos_cidades": {
+          "Londrina": 150.0,
+          "Cascavel": 160.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 140.0,
+        "variacao_pct": 7.14,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "CEBOLA PERA IMPORTADA sc 20 kg",
+        "preco": 200.0,
+        "precos_cidades": {
+          "Londrina": 200.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "CEBOLA ROXA sc 20 kg",
+        "preco": 200.0,
+        "precos_cidades": {
+          "Londrina": 200.0,
+          "Cascavel": 170.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 200.0,
+        "variacao_pct": 0.0,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "CEREJA IMPORTADA cx 4 kg",
+        "preco": 240.0,
+        "precos_cidades": {
+          "Londrina": 240.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 190.0,
+        "variacao_pct": 26.32,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "CHUCHU EXTRA AA cx 20 kg",
+        "preco": 60.0,
+        "precos_cidades": {
+          "Cascavel": 60.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 47.0,
+        "variacao_pct": 27.66,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "COUVE BROCOLO dz 6 kg",
+        "preco": 96.0,
+        "precos_cidades": {
+          "Cascavel": 96.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "COUVE CHINESA un 1,5 kg",
+        "preco": 8.0,
+        "precos_cidades": {
+          "Cascavel": 8.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "COUVE FLOR MEDIA dz 20 kg",
+        "preco": 120.0,
+        "precos_cidades": {
+          "Cascavel": 120.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "LARANJA BAHIA MEDIA cx 20 kg",
+        "preco": 130.0,
+        "precos_cidades": {
+          "Cascavel": 130.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "LARANJA LIMA MEDIA cx 20 kg",
+        "preco": 65.0,
+        "precos_cidades": {
+          "Londrina": 65.0,
+          "Cascavel": 124.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "LARANJA PERA MEDIA cx 20 kg",
+        "preco": 50.0,
+        "precos_cidades": {
+          "Cascavel": 50.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "LIMAO SICILIANO  cx 15 kg",
+        "preco": 125.0,
+        "precos_cidades": {
+          "Londrina": 125.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 120.0,
+        "variacao_pct": 4.17,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "LIMAO TAHITI GRAUDO cx 23 kg",
+        "preco": 80.0,
+        "precos_cidades": {
+          "Londrina": 80.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 105.0,
+        "variacao_pct": -23.81,
+        "aumentou": false,
+        "diminuiu": true
+      },
+      {
+        "produto": "LIMAO TAHITI MEDIO cx 23 kg",
+        "preco": 120.0,
+        "precos_cidades": {
+          "Cascavel": 120.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "MAÇA FUJI CAT 1 TP 80 A 100 cx 18 kg",
+        "preco": 135.0,
+        "precos_cidades": {
+          "Cascavel": 135.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 130.0,
+        "variacao_pct": 3.85,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "MAÇA FUJI CAT 3 TP 100 A 150 cx 18 kg",
+        "preco": 85.0,
+        "precos_cidades": {
+          "Cascavel": 85.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "MAÇA GALA CAT 1 TP 80 A 100 cx 18 kg",
+        "preco": 153.0,
+        "precos_cidades": {
+          "Cascavel": 153.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 140.0,
+        "variacao_pct": 9.29,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "MAÇA GALA CAT 3 TP 100 A 150 cx 18 kg",
+        "preco": 112.0,
+        "precos_cidades": {
+          "Cascavel": 112.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "MAMAO FORMOSA MADURO cx 15 kg",
+        "preco": 85.0,
+        "precos_cidades": {
+          "Londrina": 85.0,
+          "Cascavel": 150.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 120.0,
+        "variacao_pct": -29.17,
+        "aumentou": false,
+        "diminuiu": true
+      },
+      {
+        "produto": "MAMAO PAPAYA/HAVAI cx 8 kg",
+        "preco": 88.0,
+        "precos_cidades": {
+          "Cascavel": 88.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "MANDIOQUINHA/BATATA SALSA PRIMEIRA cx 20 kg",
+        "preco": 220.0,
+        "precos_cidades": {
+          "Cascavel": 220.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "MANGA KEITT cx 20 kg",
+        "preco": 80.0,
+        "precos_cidades": {
+          "Londrina": 80.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "MANGA TOMMY ATKING cx 20 kg",
+        "preco": 100.0,
+        "precos_cidades": {
+          "Cascavel": 100.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 87.0,
+        "variacao_pct": 14.94,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "MARACUJA AZEDO cx 11 kg",
+        "preco": 160.0,
+        "precos_cidades": {
+          "Londrina": 160.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 170.0,
+        "variacao_pct": -5.88,
+        "aumentou": false,
+        "diminuiu": true
+      },
+      {
+        "produto": "MELAO AMARELO COMUM TP-10 cx 13 kg",
+        "preco": 65.0,
+        "precos_cidades": {
+          "Cascavel": 65.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "MELAO AMARELO COMUM TP-8 cx 13 kg",
+        "preco": 70.0,
+        "precos_cidades": {
+          "Londrina": 70.0,
+          "Cascavel": 73.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "MELAO AMARELO REI 5 A 7 UN cx 10 kg",
+        "preco": 120.0,
+        "precos_cidades": {
+          "Londrina": 120.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "MORANGO  4 BANDEJAS cx 1,2 kg",
+        "preco": 30.0,
+        "precos_cidades": {
+          "Cascavel": 30.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 22.0,
+        "variacao_pct": 36.36,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "NECTARINA NACIONAL cx 10 kg",
+        "preco": 96.0,
+        "precos_cidades": {
+          "Cascavel": 96.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "PEPINO AODAI/SALADA EXTRA AA cx 20 kg",
+        "preco": 90.0,
+        "precos_cidades": {
+          "Cascavel": 90.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "PEPINO JAPONES EXTRA AA cx 20 kg",
+        "preco": 78.0,
+        "precos_cidades": {
+          "Cascavel": 78.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 80.0,
+        "variacao_pct": -2.5,
+        "aumentou": false,
+        "diminuiu": true
+      },
+      {
+        "produto": "PERA IMPORTADA PACKHAM´S TP 80 A 100 cx 18 kg",
+        "preco": 170.0,
+        "precos_cidades": {
+          "Londrina": 170.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "PESSEGO cx 10 kg",
+        "preco": 65.0,
+        "precos_cidades": {
+          "Cascavel": 65.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "PESSEGO cx 18 kg",
+        "preco": 140.0,
+        "precos_cidades": {
+          "Londrina": 140.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "REPOLHO ROXO eng 25 kg",
+        "preco": 200.0,
+        "precos_cidades": {
+          "Cascavel": 200.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 85.0,
+        "variacao_pct": 135.29,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "REPOLHO VERDE GRANDE eng 25 kg",
+        "preco": 65.0,
+        "precos_cidades": {
+          "Cascavel": 65.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 45.0,
+        "variacao_pct": 44.44,
+        "aumentou": true,
+        "diminuiu": false
+      },
+      {
+        "produto": "TANGERINA MONTEN/BERGAM cx 20 kg",
+        "preco": 130.0,
+        "precos_cidades": {
+          "Londrina": 130.0,
+          "Cascavel": 190.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "TANGERINA MURKOTE MEDIA cx 23 kg",
+        "preco": 85.0,
+        "precos_cidades": {
+          "Londrina": 85.0,
+          "Cascavel": 173.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "TOMATE LONGA VIDA EXTRA A cx 20 kg",
+        "preco": 200.0,
+        "precos_cidades": {
+          "Cascavel": 200.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 290.0,
+        "variacao_pct": -31.03,
+        "aumentou": false,
+        "diminuiu": true
+      },
+      {
+        "produto": "TOMATE LONGA VIDA EXTRA AA cx 20 kg",
+        "preco": 280.0,
+        "precos_cidades": {
+          "Cascavel": 280.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 280.0,
+        "variacao_pct": 0.0,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "TOMATE SALADETE EXTRA AA cx 20 kg",
+        "preco": 290.0,
+        "precos_cidades": {
+          "Cascavel": 290.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "UVA BENITAKE NACIONAL cx 8 kg",
+        "preco": 92.0,
+        "precos_cidades": {
+          "Cascavel": 92.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 96.0,
+        "variacao_pct": -4.17,
+        "aumentou": false,
+        "diminuiu": true
+      },
+      {
+        "produto": "UVA BRASIL/CENTENIA NACIONAL cx 8 kg",
+        "preco": 92.0,
+        "precos_cidades": {
+          "Cascavel": 92.0
+        },
+        "unidade": "R$",
+        "preco_anterior": null,
+        "variacao_pct": null,
+        "aumentou": false,
+        "diminuiu": false
+      },
+      {
+        "produto": "UVA NIAGARA ROSADA cx 8 kg",
+        "preco": 92.0,
+        "precos_cidades": {
+          "Cascavel": 92.0
+        },
+        "unidade": "R$",
+        "preco_anterior": 96.0,
+        "variacao_pct": -4.17,
+        "aumentou": false,
+        "diminuiu": true
+      },
+      {
+        "produto": "UVA THOMPSON NACIONAL cx 5 kg",
+        "preco": 94.0,
+        "precos_cidades": {
+          "Cascavel": 94.0
         },
         "unidade": "R$",
         "preco_anterior": null,
